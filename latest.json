@@ -1,55 +1,54 @@
 {
- "generated_at": "2026-12-02T19:21:49.935685+00:00",
+ "generated_at": "2026-12-03T19:19:38.921438+00:00",
  "channels_checked": 13,
  "channel_outliers": [
+  {
+   "id": "yOZqkgqGU7c",
+   "title": "This girl got STRAIGHT to business!! Special episode with carmeloanthony in celebration of the",
+   "channel": "Recess Therapy",
+   "published": "2026-12-02T15:48:58+00:00",
+   "views": 18245,
+   "thumbnail": "https://i2.ytimg.com/vi/yOZqkgqGU7c/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yOZqkgqGU7c",
+   "ratio": 5.4,
+   "median": 3398,
+   "group": "general",
+   "days_old": 1
+  },
+  {
+   "id": "NeSV8vb4hK0",
+   "title": "Proud Filipina",
+   "channel": "Tokyo Interviews",
+   "published": "2026-12-01T23:37:42+00:00",
+   "views": 3866,
+   "thumbnail": "https://i3.ytimg.com/vi/NeSV8vb4hK0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=NeSV8vb4hK0",
+   "ratio": 4.1,
+   "median": 943,
+   "group": "japan",
+   "days_old": 1
+  },
   {
    "id": "8wdSbC8y0kU",
    "title": "Excitement and positivity is the name of the game! #Sponsored #SubaruShareTheLove",
    "channel": "Recess Therapy",
    "published": "2026-11-30T15:47:38+00:00",
-   "views": 6532,
+   "views": 7069,
    "thumbnail": "https://i1.ytimg.com/vi/8wdSbC8y0kU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=8wdSbC8y0kU",
-   "ratio": 1.7,
-   "median": 3824,
+   "ratio": 2.1,
+   "median": 3398,
    "group": "general",
-   "days_old": 2
+   "days_old": 3
   }
  ],
  "search_top_week": [
   {
-   "id": "hE-1ApJb0d8",
-   "title": "Tupac Exposed EVERYONE in This Hidden Interview (Faith, Biggie, Diddy)",
-   "channel": "Valuetainment Short Clips",
-   "views": 247384,
-   "age": "1d ago",
-   "url": "https://www.youtube.com/watch?v=hE-1ApJb0d8",
-   "query": "street interview english"
-  },
-  {
-   "id": "h7L8MEbxL6Q",
-   "title": "9岁才学英语，黄仁勋现在是母语水平吗？ | He learned English at 9. Is he native level now?",
-   "channel": "Teacher Mike 麦克老师",
-   "views": 205210,
-   "age": "2d ago",
-   "url": "https://www.youtube.com/watch?v=h7L8MEbxL6Q",
-   "query": "how do you speak english street interview"
-  },
-  {
-   "id": "pY_vRLVxOsc",
-   "title": "Japanese services that nobody asked for",
-   "channel": "",
-   "views": 98000,
-   "age": "this week",
-   "url": "https://www.youtube.com/shorts/pY_vRLVxOsc",
-   "query": "asking foreigners in japan"
-  },
-  {
    "id": "SvIuVtpatIg",
    "title": "\"Even though Tokyo is such a big city...\" I asked a Dutch writer visiting Japan for the first tim...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 56984,
-   "age": "3d ago",
+   "views": 61039,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=SvIuVtpatIg",
    "query": "asking foreigners in japan"
   },
@@ -57,8 +56,8 @@
    "id": "JvSdcck51Ac",
    "title": "\"I really hope Japan never changes...\" We asked a first-time American visitor about their impress...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 52477,
-   "age": "2d ago",
+   "views": 57186,
+   "age": "3d ago",
    "url": "https://www.youtube.com/watch?v=JvSdcck51Ac",
    "query": "asking foreigners in japan"
   },
@@ -66,54 +65,54 @@
    "id": "bgU_UobPWEc",
    "title": "Things in Japan that always surprise foreigners",
    "channel": "",
-   "views": 37000,
+   "views": 55000,
    "age": "this week",
    "url": "https://www.youtube.com/shorts/bgU_UobPWEc",
    "query": "asking foreigners in japan"
   },
   {
-   "id": "VK3jMGD9fLg",
-   "title": "\"More perfect than Germany...\" We asked a high-achieving German college student visiting Japan fo...",
-   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 29067,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=VK3jMGD9fLg",
+   "id": "ieAi49WX9vo",
+   "title": "Three things in Japan that actually scare foreigners🇯🇵",
+   "channel": "",
+   "views": 47000,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/ieAi49WX9vo",
    "query": "asking foreigners in japan"
   },
   {
-   "id": "UrsPm25wqgQ",
-   "title": "JAPAN HAS CHANGED | 9 New Things Tourists Must Know in 2026 & 2027",
-   "channel": "Toshi Guide from Japan",
-   "views": 27517,
-   "age": "4d ago",
-   "url": "https://www.youtube.com/watch?v=UrsPm25wqgQ",
+   "id": "JFBTBYNTTnk",
+   "title": "\"Everything in Japan is just too perfect...\" Asking an Australian couple visiting Japan for the f...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 37382,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=JFBTBYNTTnk",
    "query": "asking foreigners in japan"
   },
   {
    "id": "l8bDyPlVsJY",
    "title": "I Stopped a Handsome Korean Guy in Tokyo... His Reaction 😍",
    "channel": "",
-   "views": 25000,
+   "views": 34000,
    "age": "this week",
    "url": "https://www.youtube.com/shorts/l8bDyPlVsJY",
    "query": "asking tourists in tokyo"
   },
   {
-   "id": "oBJ6oOd__UE",
-   "title": "Real Life English Conversation on a Bus | Speak English Confidently | Daily English Practice #shorts",
+   "id": "aufzJuU4i9w",
+   "title": "3 Strange Japanese Rules That Tourists Must Follow",
    "channel": "",
-   "views": 25000,
+   "views": 27000,
    "age": "this week",
-   "url": "https://www.youtube.com/shorts/oBJ6oOd__UE",
-   "query": "how do you speak english street interview"
+   "url": "https://www.youtube.com/shorts/aufzJuU4i9w",
+   "query": "asking tourists in tokyo"
   },
   {
-   "id": "O6Q-BRq7SdE",
-   "title": "3 Things in Japan That Always Shock Foreigners! 🇯🇵😱#shorts",
+   "id": "TrUeclLX8ok",
+   "title": "Japan Is Rude to Foreigners… or Are WE Rude? #japan",
    "channel": "",
-   "views": 23000,
+   "views": 22000,
    "age": "this week",
-   "url": "https://www.youtube.com/shorts/O6Q-BRq7SdE",
+   "url": "https://www.youtube.com/shorts/TrUeclLX8ok",
    "query": "asking foreigners in japan"
   },
   {
@@ -126,76 +125,103 @@
    "query": "asking foreigners in japan"
   },
   {
-   "id": "TrUeclLX8ok",
-   "title": "Japan Is Rude to Foreigners… or Are WE Rude? #japan",
-   "channel": "",
-   "views": 17000,
-   "age": "this week",
-   "url": "https://www.youtube.com/shorts/TrUeclLX8ok",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "JFBTBYNTTnk",
-   "title": "\"Everything in Japan is just too perfect...\" Asking an Australian couple visiting Japan for the f...",
+   "id": "jbP_lTThuu8",
+   "title": "\"This wouldn't happen in the US...\" We asked American sisters visiting Japan for the first time a...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 16893,
+   "views": 13034,
    "age": "9h ago",
-   "url": "https://www.youtube.com/watch?v=JFBTBYNTTnk",
+   "url": "https://www.youtube.com/watch?v=jbP_lTThuu8",
    "query": "asking foreigners in japan"
   },
   {
-   "id": "wDsXzeB8LmQ",
-   "title": "A Kind Stranger On a Train - English conversation speaking practice | Learn English speaking",
-   "channel": "",
-   "views": 14000,
-   "age": "this week",
-   "url": "https://www.youtube.com/shorts/wDsXzeB8LmQ",
-   "query": "how do you speak english street interview"
-  },
-  {
-   "id": "MZ9pwtZ1vJc",
-   "title": "My Salary Is $1,000 a Month... So How Do I Live? | Payday & Budget Report in Japan 🇯🇵 I was Poor…",
-   "channel": "Life in Japan as Japanese ",
-   "views": 12079,
-   "age": "2d ago",
-   "url": "https://www.youtube.com/watch?v=MZ9pwtZ1vJc",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "Lp-hHnnfexM",
-   "title": "24 Hours Alone in a Japanese Love Hotel…",
-   "channel": "Paahtis",
-   "views": 10617,
-   "age": "2d ago",
-   "url": "https://www.youtube.com/watch?v=Lp-hHnnfexM",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "IzfxsRg1FcU",
-   "title": "11 Years in Japan, 13 Years in China: What Life Is Really Like",
-   "channel": "Gaijin50 Plus",
-   "views": 10540,
-   "age": "2d ago",
-   "url": "https://www.youtube.com/watch?v=IzfxsRg1FcU",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "RGK-U8qcKVM",
-   "title": "Learn HAVE and HAS through 12 real-life English conversations!",
-   "channel": "Easy English Practice",
-   "views": 7771,
+   "id": "IXErVt4avlk",
+   "title": "A Day in the Life of a Vietnamese Working Mom in Tokyo's IT World",
+   "channel": "Otsukare Japan",
+   "views": 12635,
    "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=RGK-U8qcKVM",
-   "query": "how do you speak english street interview"
+   "url": "https://www.youtube.com/watch?v=IXErVt4avlk",
+   "query": "asking foreigners in japan"
   },
   {
-   "id": "vdSdahesyow",
-   "title": "day 1 of ordering coffee in english☕️ #English #StudyEnglish #EnglishTips #SpeakEnglish",
+   "id": "tKwr29sNqyo",
+   "title": "ive lived in japan 8 years and still cant read kanji?",
    "channel": "",
-   "views": 7300,
+   "views": 10000,
    "age": "this week",
-   "url": "https://www.youtube.com/shorts/vdSdahesyow",
-   "query": "how do you speak english street interview"
+   "url": "https://www.youtube.com/shorts/tKwr29sNqyo",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "Rqvci3-utvY",
+   "title": "He's From Spain But Speaks Perfect Japanese?! 😱 | Street Photography in Tokyo",
+   "channel": "",
+   "views": 9000,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/Rqvci3-utvY",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "Ll-KSCyV6NA",
+   "title": "3 things in Japan that always surprise foreigners! #shorts",
+   "channel": "",
+   "views": 5500,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/Ll-KSCyV6NA",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "uGb-gtb-6Ko",
+   "title": "Asking a Spanish Girl to Rank Nationalities 🇪🇸",
+   "channel": "City Pulse",
+   "views": 5157,
+   "age": "3d ago",
+   "url": "https://www.youtube.com/watch?v=uGb-gtb-6Ko",
+   "query": "street interview english"
+  },
+  {
+   "id": "ePUNaOW8EZQ",
+   "title": "Asking COUPLES How They Met | Easy English 241",
+   "channel": "Easy English",
+   "views": 4885,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=ePUNaOW8EZQ",
+   "query": "street interview english"
+  },
+  {
+   "id": "u-f1WWHP74U",
+   "title": "My Japanese Classmate Refused My Food",
+   "channel": "",
+   "views": 2800,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/u-f1WWHP74U",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "1hLFOxVU4FM",
+   "title": "Three things in Japan that freak out foreigners🇯🇵",
+   "channel": "",
+   "views": 2600,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/1hLFOxVU4FM",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "f9NchHPD9iU",
+   "title": "Does Japan actually hate foreigners? 🇯🇵",
+   "channel": "",
+   "views": 2300,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/f9NchHPD9iU",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "j9_VXaT_5sc",
+   "title": "Speaking Japanese Is Easy… Until You Land in Tokyo",
+   "channel": "",
+   "views": 2300,
+   "age": "this week",
+   "url": "https://www.youtube.com/shorts/j9_VXaT_5sc",
+   "query": "asking tourists in tokyo"
   }
  ],
  "errors": []
