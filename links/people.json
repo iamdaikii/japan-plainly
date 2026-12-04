@@ -1,0 +1,23 @@
+{
+  "_howto": "Add one object per interviewed person to the people array. Required: n (1-1000). Optional: country (2-letter code like US, FR, BR), name (first name or nickname only), place, date (YYYY-MM-DD), tip.en / tip.ja (one short sentence), links.tiktok / links.instagram / links.youtube (full https URL of that video). The page counts entries with n >= 1. Entry 0 is the declaration video and is not counted.",
+  "goal": 1000,
+  "people": [
+    {
+      "n": 0,
+      "date": "2026-12-04",
+      "title": {
+        "en": "Why I'm doing this",
+        "ja": "宣言：なぜやるのか"
+      },
+      "tip": {
+        "en": "I'm scared of speaking English. So I am going to ask 1,000 people in Japan.",
+        "ja": "僕も英語を話すのが怖い。だから、日本にいる1,000人に聞きます。"
+      },
+      "links": {
+        "tiktok": "",
+        "instagram": "",
+        "youtube": ""
+      }
+    }
+  ]
+}
