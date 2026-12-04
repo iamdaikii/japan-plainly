@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daiki — Asking People in Japan How to Speak English</title>
+<meta name="description" content="Asking People in Japan How to Speak English. Goal: 1,000 people. Follow the count and watch every interview.">
+<link rel="canonical" href="https://iamdaikii.github.io/japan-plainly/links/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iamdaikii.github.io/japan-plainly/links/">
+<meta property="og:title" content="Asking People in Japan How to Speak English.">
+<meta property="og:description" content="日本にいる人に英語話す方法聞いてみた！ Goal : 1,000 people">
+<meta property="og:image" content="https://iamdaikii.github.io/japan-plainly/links/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+/* Pick the tab before first paint: ?lang= > #hash > saved choice > browser language */
+(function(){
+  var l=null,m=/[?&]lang=(ja|en)\b/i.exec(location.search),h=/^#(ja|en)$/i.exec(location.hash);
+  if(m)l=m[1].toLowerCase();else if(h)l=h[1].toLowerCase();
+  if(!l){try{l=localStorage.getItem('links-lang')}catch(e){}}
+  if(l!=='ja'&&l!=='en')l=/^ja\b/i.test(navigator.language||'')?'ja':'en';
+  document.documentElement.lang=l;
+})();
+</script>
+<link rel="preload" href="fonts/BarlowCondensed-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;900&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Barlow Condensed";src:url(fonts/BarlowCondensed-ExtraBold.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+:root{--k:#0b0b0b;--w:#fff;--y:#ffe500;--g:#a8a8a8;--line:#3a3a3a;
+  --disp:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--k);color:var(--w);font:500 16px/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.prog :focus-visible{outline-color:var(--k)}
+html[lang=en] .ja,html[lang=ja] .en{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- top bar with the two tabs ---------- */
+.bar{position:sticky;top:0;z-index:10;background:var(--k);border-bottom:2px solid var(--w)}
+.bar-in{max-width:1000px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:800 28px/1 var(--disp);letter-spacing:.02em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.brand small{font:800 15px/1 var(--disp);letter-spacing:.12em;color:var(--y)}
+.seg{display:flex;border:2px solid var(--w)}
+.seg button{min-width:88px;height:48px;padding:0 14px;background:var(--k);border:0;font-weight:900;font-size:15px;line-height:1}
+.seg button+button{border-left:2px solid var(--w)}
+.seg button[aria-pressed=true]{background:var(--y);color:var(--k)}
+
+/* ---------- layout ---------- */
+.page{max-width:480px;margin:0 auto;padding:0 20px 56px}
+.flow>section{margin-top:44px}
+
+/* ---------- hero ---------- */
+.hero{container-type:inline-size;padding-top:20px}
+.shot{position:relative;margin:0}
+.shot img{width:100%;height:auto;aspect-ratio:800/660;object-fit:cover;background:#222}
+.shot figcaption{position:absolute;left:0;top:0;background:var(--k);color:var(--w);font:800 15px/1 var(--disp);letter-spacing:.12em;padding:8px 10px 7px}
+.head{position:relative;margin-top:-6vw;margin-top:-6.5cqw;display:flex;flex-direction:column;gap:6px}
+.head span{display:block;-webkit-text-stroke:.24em var(--k);paint-order:stroke fill;stroke-linejoin:round}
+.h-en{font:800 9.9vw/.98 var(--disp);font-size:10.6cqw;letter-spacing:.005em;color:var(--w)}
+.h-ja{font:900 6.2vw/1.25 var(--body);font-size:6.6cqw;color:var(--y);-webkit-text-stroke-width:.2em}
+html[lang=ja] .h-ja{order:-1;font-size:7.9vw;font-size:8.2cqw;line-height:1.2}
+html[lang=ja] .h-en{font-size:7vw;font-size:7.4cqw}
+html[lang=ja] .head{margin-top:-6vw;margin-top:-6.5cqw}
+.goal{display:inline-block;margin-top:14px;background:var(--y);color:var(--k);font:800 24px/1 var(--disp);letter-spacing:.03em;padding:8px 12px 7px}
+.say{margin-top:22px;font-weight:900;font-size:20px;line-height:1.5;border-left:6px solid var(--y);padding-left:14px}
+html[lang=ja] .say{font-size:19px;line-height:1.65}
+.say.ja span{display:inline-block}
+.quick{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--w)}
+.quick li+li{border-left:2px solid var(--w)}
+.quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:68px;text-decoration:none;font-weight:900;font-size:13px;line-height:1}
+.quick svg{width:24px;height:24px}
+.quick a:hover,.quick a:active{background:var(--y);color:var(--k)}
+.say small{display:block;margin-top:8px;font-weight:500;font-size:14px;color:var(--g)}
+
+/* ---------- progress: person 0 of 1,000 ---------- */
+.prog{background:var(--y);color:var(--k);margin-left:-20px;margin-right:-20px;padding:26px 20px 26px}
+.kick{font:800 20px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase}
+html[lang=ja] .kick{font:900 15px/1 var(--body);letter-spacing:.08em}
+.count{display:flex;align-items:flex-end;gap:10px;margin-top:2px}
+.count b{font:800 148px/.84 var(--disp);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.count span{font:800 46px/1 var(--disp);padding-bottom:4px;white-space:nowrap}
+.count span i{font-style:normal;font:900 20px/1 var(--body);margin-left:2px}
+.start{margin-top:10px;font-weight:900;font-size:24px;line-height:1.3}
+.start small{display:block;font:800 18px/1.2 var(--disp);letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+html[lang=ja] .start small{font-size:17px}
+.how{margin-top:12px;font-size:15px;line-height:1.65;font-weight:500}
+
+.wall{margin-top:20px}
+.blk{display:grid;grid-template-columns:1fr 34px;align-items:end;margin-bottom:5px}
+.cells{display:grid;grid-template-columns:repeat(25,1fr);gap:2px}
+.c{display:block;aspect-ratio:1;background:rgba(11,11,11,.16);border:0;padding:0;margin:0;min-width:0}
+.c.f{background:var(--k)}
+.c.nx{background:var(--w);box-shadow:inset 0 0 0 2px var(--k)}
+.c.sel{box-shadow:inset 0 0 0 2px var(--k);background:var(--y)}
+.blk em{font:800 15px/1 var(--disp);font-style:normal;text-align:right;opacity:.75}
+@keyframes blink{0%,55%{background:var(--w)}56%,100%{background:var(--k)}}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .c.nx{animation:blink 1.1s steps(1) infinite}
+  .wall.pre .blk{opacity:0}
+  .wall.go .blk{animation:rise .32s both;animation-delay:calc(var(--b)*70ms)}
+}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:13px;font-weight:900;line-height:1.3}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:13px;height:13px;display:block;background:rgba(11,11,11,.16)}
+.legend .lf{background:var(--k)}
+.legend .ln{background:var(--w);box-shadow:inset 0 0 0 2px var(--k)}
+.status{margin-top:12px;min-height:52px;border:2px solid var(--k);padding:10px 12px;font-weight:900;font-size:15px;line-height:1.5;display:flex;align-items:center}
+
+.plist{list-style:none;margin:18px 0 0;padding:0}
+.plist li+li{margin-top:6px}
+.pbtn{width:100%;min-height:68px;display:grid;grid-template-columns:62px 1fr 22px;align-items:center;gap:12px;text-align:left;background:var(--k);color:var(--w);border:0;padding:8px 14px 8px 0}
+.pbtn .num{font:800 38px/1 var(--disp);color:var(--y);text-align:center}
+.pbtn .t{font-weight:900;font-size:16px;line-height:1.35;display:block}
+.pbtn .s{font-size:13px;line-height:1.4;color:#d0d0d0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pbtn svg{width:18px;height:18px}
+.more{margin-top:8px;width:100%;min-height:48px;background:transparent;border:2px solid var(--k);font-weight:900;font-size:15px}
+.you{margin-top:22px;border-top:2px solid var(--k);padding-top:18px}
+.you h3{font:800 40px/1 var(--disp);letter-spacing:.005em}
+html[lang=ja] .you h3{font:900 23px/1.4 var(--body)}
+.you p{margin-top:8px;font-size:15px;line-height:1.65}
+.you p b{font-weight:900}
+
+/* ---------- link rows ---------- */
+h2{font:800 34px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase}
+h2.ja,html[lang=ja] h2{font:900 23px/1.35 var(--body);letter-spacing:0;text-transform:none}
+.sub{margin-top:8px;color:var(--g);font-size:14px;line-height:1.6}
+.rows{list-style:none;margin:16px 0 0;padding:0;border:2px solid var(--w)}
+.rows li+li{border-top:2px solid var(--w)}
+.row{display:grid;grid-template-columns:30px 1fr 20px;align-items:center;gap:14px;min-height:68px;padding:11px 14px;text-decoration:none}
+.row .ic{width:30px;height:30px}
+.row .t{display:block;font-weight:900;font-size:17px;line-height:1.35}
+.row .s{display:block;font-size:13px;line-height:1.45;color:var(--g)}
+.row .go{width:18px;height:18px}
+a.row:hover,a.row:active{background:var(--y);color:var(--k)}
+a.row:hover .s,a.row:active .s{color:var(--k)}
+.rows.big .row{min-height:76px}
+.rows.big .t{font:800 28px/1.05 var(--disp);letter-spacing:.03em;text-transform:uppercase}
+.rows.soon{border-style:dashed;border-color:#6a6a6a}
+.rows.soon .row{color:var(--g);grid-template-columns:1fr auto}
+.rows.soon .tag{font-weight:900;font-size:13px;border:2px solid #6a6a6a;padding:5px 9px;line-height:1;white-space:nowrap}
+
+details{margin-top:16px;border:2px solid var(--w)}
+summary{list-style:none;display:grid;grid-template-columns:1fr 20px;align-items:center;gap:14px;min-height:68px;padding:11px 14px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:18px;height:18px;position:relative}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:0;right:0;top:8px;height:3px;background:currentColor}
+summary .pm::after{transform:rotate(90deg)}
+details[open] summary .pm::after{display:none}
+details[open] summary{border-bottom:2px solid var(--w)}
+details .rows{margin:0;border:0}
+
+footer{margin-top:52px;border-top:2px solid var(--line);padding-top:18px;color:var(--g);font-size:13px;line-height:1.7}
+footer a{text-underline-offset:3px}
+
+/* ---------- person card ---------- */
+dialog{border:0;padding:0;background:var(--k);color:var(--w);width:100%;max-width:480px;margin:auto auto 0;border-top:6px solid var(--y);max-height:88vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.card{padding:18px 20px calc(22px + env(safe-area-inset-bottom))}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.card .lbl{font:800 18px/1 var(--disp);letter-spacing:.12em;color:var(--y);text-transform:uppercase}
+html[lang=ja] .card .lbl{font:900 14px/1.2 var(--body);letter-spacing:.06em}
+.card .big{font:800 96px/.86 var(--disp);margin-top:6px}
+.card .who{font-weight:900;font-size:19px;line-height:1.4;margin-top:8px}
+.card .tip{margin-top:12px;font-weight:900;font-size:20px;line-height:1.55;border-left:6px solid var(--y);padding-left:14px}
+.card .meta{margin-top:10px;color:var(--g);font-size:13px}
+.x{width:48px;height:48px;flex:none;background:var(--k);border:2px solid var(--w);display:grid;place-items:center}
+.x svg{width:18px;height:18px}
+.card .rows{margin-top:16px}
+.card .row{min-height:56px;padding:8px 14px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.nav button{min-height:48px;background:var(--k);border:2px solid var(--w);font-weight:900;font-size:14px}
+.nav button:disabled{opacity:.35;cursor:default}
+
+/* ---------- desktop: hero stays put on the left ---------- */
+@media (min-width:960px){
+  .page{max-width:1000px;display:grid;grid-template-columns:400px 460px;justify-content:center;gap:76px;align-items:start;padding-bottom:80px}
+  .hero{position:sticky;top:86px;padding-top:36px}
+  .flow{padding-top:36px}
+  .flow>section:first-child{margin-top:0}
+  .prog{margin-left:0;margin-right:0;padding:28px 26px}
+  dialog{margin:auto;border:3px solid var(--w);border-top:6px solid var(--y)}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="./" aria-label="Daiki, Tokyo">DAIKI <small>TOKYO</small></a>
+    <div class="seg" role="group" aria-label="Language / 言語">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- ===== hero: who he is, in the words of his Instagram bio ===== -->
+  <div class="hero">
+    <figure class="shot">
+      <picture>
+        <source srcset="img/daiki.webp" type="image/webp">
+        <img src="img/daiki.jpg" width="800" height="660" alt="Daiki looking into the camera in a Tokyo park" fetchpriority="high">
+      </picture>
+      <figcaption>@I_AM_DAIKII</figcaption>
+    </figure>
+    <h1 class="head">
+      <span class="h-en" lang="en">Asking People in Japan<br>How to Speak English.</span>
+      <span class="h-ja" lang="ja">日本にいる人に<br>英語話す方法聞いてみた！</span>
+    </h1>
+    <p class="goal" lang="en">Goal : 1,000 people</p>
+
+    <p class="say en">I'm scared of speaking English too. So I'm asking 1,000 people in Japan how they learned.<small>Daiki, Tokyo</small></p>
+    <p class="say ja"><span>僕も英語話すの怖い。</span><span>でも僕みたいな人の</span><span>力になりたいから、</span><span>まずは自分から。</span><small>だいき（東京）</small></p>
+    <ul class="quick" aria-label="Daiki on social media">
+      <li><a href="https://www.tiktok.com/@i_am_daikii" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a></li>
+      <li><a href="https://www.instagram.com/i_am_daikii/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+      <li><a href="https://www.youtube.com/@i_am_daikii" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 4.5h16a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3zm5.6 3.9v7.2l6.4-3.6z"/></svg>YouTube</a></li>
+    </ul>
+  </div>
+
+  <div class="flow">
+
+    <!-- ===== progress wall, driven by people.json ===== -->
+    <section class="prog" aria-labelledby="prog-h">
+      <h2 class="vh" id="prog-h"><span class="en">Progress</span><span class="ja">1,000人の進捗</span></h2>
+      <p class="kick"><span class="en">Person</span><span class="ja">いま</span></p>
+      <p class="count" id="count" aria-label="0 / 1,000"><b id="num">0</b><span>/ 1,000<i class="ja">人</i></span></p>
+      <p class="start" id="start"><span class="en">Day 1 starts here.</span><span class="ja">ここから始まる。</span></p>
+      <p class="how en">One square = one person I asked on the street. 1,000 squares to fill.</p>
+      <p class="how ja">街で1人に聞くたびに、マスが1つ埋まります。全部で1,000マス。</p>
+
+      <div class="wall pre" id="wall" aria-hidden="true"></div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="lf"></i><span class="en">Asked</span><span class="ja">聞いた人</span></span>
+        <span><i class="ln"></i><span class="en">Next</span><span class="ja">次の1人</span></span>
+        <span><i></i><span class="en">Open</span><span class="ja">これから</span></span>
+      </div>
+      <p class="status" id="status" aria-live="polite"></p>
+
+      <ul class="plist" id="plist"></ul>
+      <button class="more" id="more" type="button" hidden></button>
+
+      <div class="you en">
+        <h3>Could you be Person #<span class="nextn">1</span>?</h3>
+        <p><b>If you see me in Tokyo, say hi.</b> I film around Asakusa, Shibuya / Harajuku and Ginza.</p>
+      </div>
+      <div class="you ja">
+        <h3>次は <span class="nextn">1</span> 人目。</h3>
+        <p>浅草、渋谷・原宿、銀座あたりで聞いています。<b style="display:inline-block">動画は下のリンクから。</b></p>
+      </div>
+    </section>
+
+    <!-- ===== watch ===== -->
+    <section aria-labelledby="watch-h">
+      <h2 id="watch-h"><span class="en">Watch the interviews</span><span class="ja">インタビューを見る</span></h2>
+      <ul class="rows big">
+        <li><a class="row" href="https://www.tiktok.com/@i_am_daikii" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          <span><span class="t">TikTok</span><span class="s">@i_am_daikii</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+        <li><a class="row" href="https://www.instagram.com/i_am_daikii/" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+          <span><span class="t">Instagram</span><span class="s">@i_am_daikii</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+        <li><a class="row" href="https://www.youtube.com/@i_am_daikii" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 4.5h16a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3zm5.6 3.9v7.2l6.4-3.6z"/></svg>
+          <span><span class="t">YouTube</span><span class="s">@i_am_daikii</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+      </ul>
+    </section>
+
+    <!-- ===== 日本語タブだけ: DARE.（準備中） ===== -->
+    <section class="ja" aria-labelledby="dare-h">
+      <h2 id="dare-h">英語コミュニティ</h2>
+      <ul class="rows soon">
+        <li><div class="row">
+          <span><span class="t">DARE.</span></span>
+          <span class="tag">準備中</span>
+        </div></li>
+      </ul>
+    </section>
+
+    <!-- ===== English tab only: Why Japan Does That ===== -->
+    <section class="en" aria-labelledby="why-h">
+      <h2 id="why-h">Why Japan Does That</h2>
+      <p class="sub">My other project: short answers to "why do people in Japan do that?"</p>
+      <ul class="rows">
+        <li><a class="row" href="https://www.youtube.com/@WhyJapanDoesThat-j5z" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 4.5h16a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3zm5.6 3.9v7.2l6.4-3.6z"/></svg>
+          <span><span class="t">The YouTube channel</span><span class="s">Short animated explainers</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+        <li><a class="row" href="https://askdaiki.substack.com" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2.5h18v2.8H3zM3 7.6h18v2.8H3zM3 12.7h18V22l-9-5-9 5z"/></svg>
+          <span><span class="t">The newsletter</span><span class="s">Same name, on Substack</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+      </ul>
+    </section>
+
+    <!-- ===== English tab only: guides (free first, paid collapsed) ===== -->
+    <section class="en" aria-labelledby="guide-h">
+      <h2 id="guide-h">Coming to Japan?</h2>
+      <ul class="rows">
+        <li><a class="row" href="https://iamdaikii.github.io/japan-plainly/">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM9 11h6M9 15h6"/></svg>
+          <span><span class="t">Japan, Plainly</span><span class="s">Free guides to visiting and living in Japan</span></span>
+          <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+      </ul>
+      <details>
+        <summary><span><span class="t" style="display:block;font-weight:900;font-size:17px;line-height:1.35">Guides I wrote</span><span class="s" style="display:block;font-size:13px;color:var(--g)">6 paid downloads on Gumroad and Kindle</span></span><span class="pm" aria-hidden="true"></span></summary>
+        <ul class="rows">
+          <li><a class="row" href="https://iamdaikii.gumroad.com/l/mflarw" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Japan for First-Timers</span><span class="s">Ticket gate, register, shrine</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <li><a class="row" href="https://iamdaikii.gumroad.com/l/lsndt" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Your Name in Japanese</span><span class="s">100 names in katakana &amp; kanji</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <li><a class="row" href="https://iamdaikii.gumroad.com/l/bthmyd" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Your Name in Kanji</span><span class="s">Custom art print</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <li><a class="row" href="https://iamdaikii.gumroad.com/l/wknqqy" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Eating in Japan with Allergies or a Special Diet</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <li><a class="row" href="https://iamdaikii.gumroad.com/l/pdwgvwo" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Renting an Apartment in Japan</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <!-- TODO: replace this Amazon search link with the direct book URL -->
+          <li><a class="row" href="https://www.amazon.com/s?k=%22Japan+First+Trip+Handbook%22&amp;i=digital-text" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="t">Japan First Trip Handbook</span><span class="s">Kindle</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+          <li><a class="row" href="https://iamdaikii.gumroad.com" rel="noopener"><span class="ic" aria-hidden="true"></span>
+            <span><span class="s" style="color:inherit">See everything on Gumroad</span></span>
+            <svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a></li>
+        </ul>
+      </details>
+    </section>
+
+    <footer>
+      <p class="en">Made by Daiki in Tokyo. The count is updated every time a new interview goes up.</p>
+      <p class="ja">だいき（東京）。新しいインタビューを公開するたびに、数字を更新します。</p>
+    </footer>
+  </div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-lbl"><div class="card" id="card"></div></dialog>
+
+<script>
+(function(){
+'use strict';
+var GOAL=1000, PER=100;
+/* Used when people.json cannot be read (e.g. opened as a local file). Keep in sync with entry 0. */
+var FALLBACK={goal:1000,people:[{n:0,date:'2026-12-04',title:{en:"Why I'm doing this",ja:'宣言：なぜやるのか'},
+  tip:{en:"I'm scared of speaking English. So I am going to ask 1,000 people in Japan.",ja:'僕も英語を話すのが怖い。だから、日本にいる1,000人に聞きます。'},links:{}}]};
+var PROFILE={tiktok:'https://www.tiktok.com/@i_am_daikii',instagram:'https://www.instagram.com/i_am_daikii/',youtube:'https://www.youtube.com/@i_am_daikii'};
+var PNAME={tiktok:'TikTok',instagram:'Instagram',youtube:'YouTube'};
+var T={
+  en:{title:'Daiki — Asking People in Japan How to Speak English',
+      desc:'Asking People in Japan How to Speak English. Goal: 1,000 people. Follow the count and watch every interview.',
+      ep0:'Episode 0',person:'Person',from:'from ',watch:'Watch on ',close:'Close',prev:'Earlier',next:'Later',
+      idle:'Tap a square.',open:function(n){return '#'+n+' is still open. Could it be you?'},
+      nxt:function(n){return '#'+n+' is next. Could it be you?'},
+      day1:'Day 1 starts here.',togo:function(r){return r.toLocaleString('en')+' to go.'},
+      all:function(c){return 'Show all '+c},less:'Show fewer',before:'Before Person #1'},
+  ja:{title:'だいき｜日本にいる人に英語話す方法聞いてみた！',
+      desc:'日本にいる人に英語話す方法聞いてみた！目標は1,000人。進み具合と、すべてのインタビューをここから。',
+      ep0:'エピソード 0',person:'',from:'',watch:'',close:'閉じる',prev:'前へ',next:'次へ',
+      idle:'マスをタップしてみてください。',open:function(n){return '#'+n+' はまだ空いています。'},
+      nxt:function(n){return '次は #'+n+'。まだ誰も入っていません。'},
+      day1:'ここから始まる。',togo:function(r){return 'あと '+r.toLocaleString('en')+' 人。'},
+      all:function(c){return 'すべて見る（'+c+'）'},less:'たたむ',before:'1人目の前に'}
+};
+var $=function(id){return document.getElementById(id)};
+var root=document.documentElement, lang=root.lang==='ja'?'ja':'en';
+var people=[], byN={}, count=0, nextN=1, showAll=false, openN=null, sel=null;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function url(u){return typeof u==='string'&&/^https:\/\//.test(u)?u:''}
+function pick(o){if(!o)return '';if(typeof o==='string')return o;return o[lang]||o.en||o.ja||''}
+function flag(cc){if(!/^[A-Za-z]{2}$/.test(cc||''))return '';cc=cc.toUpperCase();
+  return String.fromCodePoint(127397+cc.charCodeAt(0),127397+cc.charCodeAt(1))}
+function country(cc){if(!/^[A-Za-z]{2}$/.test(cc||''))return '';
+  try{return new Intl.DisplayNames([lang],{type:'region'}).of(cc.toUpperCase())||cc}catch(e){return cc.toUpperCase()}}
+function who(p){var c=country(p.country),f=flag(p.country),bits=[];
+  if(p.name)bits.push(p.name);
+  if(c)bits.push((p.name?T[lang].from:'')+c);
+  return (f?f+' ':'')+bits.join(lang==='ja'?'・':' ')}
+function label(p){return p.n===0?T[lang].ep0:(lang==='ja'?p.n+' 人目':'Person #'+p.n)}
+function heading(p){return p.n===0?(pick(p.title)||T[lang].before):(who(p)||label(p))}
+var ARROW='<svg class="go" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg>';
+var CHEV='<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m6 3 6 6-6 6"/></svg>';
+
+/* ---- language tabs ---- */
+function setLang(l,save){
+  lang=l==='ja'?'ja':'en'; root.lang=lang;
+  var bs=document.querySelectorAll('.seg button');
+  for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-lang')===lang));
+  document.title=T[lang].title;
+  var d=document.querySelector('meta[name=description]');if(d)d.setAttribute('content',T[lang].desc);
+  if(save){try{localStorage.setItem('links-lang',lang)}catch(e){}}
+  renderText();
+}
+document.querySelector('.seg').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  setLang(b.getAttribute('data-lang'),true);
+  if(history.replaceState)history.replaceState(null,'',location.pathname+'#'+lang);
+});
+window.addEventListener('hashchange',function(){var h=/^#(ja|en)$/i.exec(location.hash);if(h)setLang(h[1].toLowerCase(),false)});
+
+/* ---- the wall of 1,000 ---- */
+function buildWall(){
+  var h='',n=1;
+  for(var b=0;b<GOAL/PER;b++){
+    h+='<div class="blk" style="--b:'+b+'"><div class="cells">';
+    for(var i=0;i<PER;i++,n++){
+      var p=byN[n];
+      h+=p?'<button type="button" class="c f" data-n="'+n+'" tabindex="-1"></button>'
+          :'<i class="c'+(n===nextN?' nx':'')+'" data-n="'+n+'"></i>';
+    }
+    h+='</div><em>'+(n-1).toLocaleString('en')+'</em></div>';
+  }
+  var w=$('wall'); w.innerHTML=h;
+  if(reduce||!('IntersectionObserver' in window)){w.classList.remove('pre');return}
+  var io=new IntersectionObserver(function(es){
+    if(es[0].isIntersecting){w.classList.add('go');w.classList.remove('pre');io.disconnect()}
+  },{rootMargin:'0px 0px -12% 0px'});
+  io.observe(w);
+}
+$('wall').addEventListener('click',function(e){
+  var c=e.target.closest('.c');if(!c)return;
+  var n=+c.getAttribute('data-n');
+  if(byN[n]){openCard(n);return}
+  if(sel)sel.classList.remove('sel');
+  sel=c; if(n!==nextN)c.classList.add('sel');
+  $('status').textContent=n===nextN?T[lang].nxt(n):T[lang].open(n);
+  $('status').setAttribute('data-n',n);
+});
+
+/* ---- text that depends on language + data ---- */
+function renderText(){
+  var t=T[lang];
+  var st=$('status'),sn=+st.getAttribute('data-n');
+  st.textContent=sn?(sn===nextN?t.nxt(sn):t.open(sn)):t.idle;
+  $('count').setAttribute('aria-label',count+' / 1,000');
+  if(count>0)$('start').innerHTML='<span>'+esc(t.togo(GOAL-count))+'</span>';
+  var nn=document.querySelectorAll('.nextn');for(var i=0;i<nn.length;i++)nn[i].textContent=nextN.toLocaleString('en');
+  renderList();
+  if(openN!==null&&$('dlg').open)renderCard(openN);
+}
+function renderList(){
+  var list=people.slice().sort(function(a,b){return b.n-a.n});
+  var LIM=5, shown=showAll?list:list.slice(0,LIM), h='';
+  shown.forEach(function(p){
+    var s=p.n===0?T[lang].before+(p.date?' · '+p.date.replace(/-/g,'.'):''):pick(p.tip);
+    h+='<li><button type="button" class="pbtn" data-n="'+p.n+'"><span class="num">'+p.n+'</span>'+
+       '<span><span class="t">'+esc(heading(p))+'</span>'+(s?'<span class="s">'+esc(s)+'</span>':'')+'</span>'+CHEV+'</button></li>';
+  });
+  $('plist').innerHTML=h;
+  var m=$('more'); m.hidden=list.length<=LIM; m.textContent=showAll?T[lang].less:T[lang].all(list.length);
+}
+$('plist').addEventListener('click',function(e){var b=e.target.closest('.pbtn');if(b)openCard(+b.getAttribute('data-n'))});
+$('more').addEventListener('click',function(){showAll=!showAll;renderList()});
+
+/* ---- person card ---- */
+function renderCard(n){
+  var p=byN[n];if(!p)return;
+  var t=T[lang],tip=pick(p.tip),links='',meta=[];
+  ['tiktok','instagram','youtube'].forEach(function(k){
+    var u=url(p.links&&p.links[k]);
+    if(!u&&p.n===0)u=PROFILE[k];           /* episode 0: fall back to the profile */
+    if(u)links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+esc(u)+'" rel="noopener"><span class="t">'+
+      (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>';
+  });
+  if(!links)['tiktok','instagram','youtube'].forEach(function(k){
+    links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+PROFILE[k]+'" rel="noopener"><span class="t">'+
+      (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>'});
+  if(p.place)meta.push(esc(p.place));
+  if(p.date)meta.push(esc(String(p.date).replace(/-/g,'.')));
+  var order=people.map(function(x){return x.n}).sort(function(a,b){return a-b}),ix=order.indexOf(n);
+  $('card').innerHTML=
+    '<div class="card-top"><div><p class="lbl" id="dlg-lbl">'+esc(label(p))+'</p><p class="big">'+p.n+'</p></div>'+
+    '<button type="button" class="x" id="dlg-x" aria-label="'+t.close+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 3l12 12M15 3 3 15"/></svg></button></div>'+
+    '<p class="who">'+esc(heading(p))+'</p>'+
+    (tip?'<p class="tip">'+esc(tip)+'</p>':'')+
+    (meta.length?'<p class="meta">'+meta.join(' · ')+'</p>':'')+
+    '<ul class="rows">'+links+'</ul>'+
+    (order.length>1?'<div class="nav"><button type="button" data-go="'+(ix>0?order[ix-1]:'')+'"'+(ix>0?'':' disabled')+'>← '+t.prev+'</button>'+
+      '<button type="button" data-go="'+(ix<order.length-1?order[ix+1]:'')+'"'+(ix<order.length-1?'':' disabled')+'>'+t.next+' →</button></div>':'');
+}
+function openCard(n){
+  if(!byN[n])return; openN=n; renderCard(n);
+  var d=$('dlg'); if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+}
+$('dlg').addEventListener('click',function(e){
+  var d=$('dlg');
+  if(e.target===d||e.target.closest('#dlg-x')){if(d.close)d.close();else d.removeAttribute('open');return}
+  var g=e.target.closest('[data-go]');
+  if(g&&g.getAttribute('data-go')!==''){openN=+g.getAttribute('data-go');renderCard(openN)}
+});
+
+/* ---- count-up ---- */
+function countUp(to){
+  var el=$('num'); if(reduce||to<=0){el.textContent=to.toLocaleString('en');return}
+  var t0=null,dur=Math.min(1400,500+to*8);
+  function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur);k=1-Math.pow(1-k,3);
+    el.textContent=Math.round(to*k).toLocaleString('en');if(k<1)requestAnimationFrame(step)}
+  requestAnimationFrame(step);
+}
+
+/* ---- load ---- */
+function init(data){
+  people=[];byN={};
+  (data&&Array.isArray(data.people)?data.people:[]).forEach(function(p){
+    var n=Number(p&&p.n); if(!Number.isInteger(n)||n<0||n>GOAL||byN[n])return;
+    p.n=n; byN[n]=p; people.push(p);
+  });
+  count=people.filter(function(p){return p.n>=1}).length;
+  nextN=1; while(byN[nextN]&&nextN<GOAL)nextN++;
+  var num=$('num'); if(count>=100)num.style.fontSize=count>=1000?'96px':'124px';
+  buildWall(); setLang(lang,false); countUp(count);
+}
+fetch('people.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(init).catch(function(){init(FALLBACK)});
+})();
+</script>
+</body>
+</html>
