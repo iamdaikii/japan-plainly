@@ -667,11 +667,12 @@ function renderText(){
   renderList();
   if(openN!==null&&$('dlg').open)renderCard(openN);
 }
+function isLocked(p){var hv=p.links&&(url(p.links.tiktok)||url(p.links.instagram)||url(p.links.youtube)),r=p.release?new Date(p.release):null;return p.n>0&&!hv&&!(r&&!isNaN(r)&&r<=Date.now())}
 function renderList(){
   var list=people.slice().sort(function(a,b){return b.n-a.n});
   var LIM=5, shown=showAll?list:list.slice(0,LIM), h='';
   shown.forEach(function(p){
-    var s=p.n===0?T[lang].before+(p.date?' · '+p.date.replace(/-/g,'.'):''):pick(p.tip);
+    var s=p.n===0?T[lang].before+(p.date?' · '+p.date.replace(/-/g,'.'):''):(isLocked(p)?(lang==='ja'?'コツは？？？':'Tip: ???'):pick(p.tip));
     h+='<li><button type="button" class="pbtn" data-n="'+p.n+'"><span class="num">'+p.n+'</span>'+
        '<span><span class="t">'+esc(heading(p))+'</span>'+(s?'<span class="s">'+esc(s)+'</span>':'')+'</span>'+CHEV+'</button></li>';
   });
@@ -685,13 +686,20 @@ $('more').addEventListener('click',function(){showAll=!showAll;renderList()});
 function renderCard(n){
   var p=byN[n];if(!p)return;
   var t=T[lang],tip=pick(p.tip),links='',meta=[];
+  var locked=isLocked(p);
   ['tiktok','instagram','youtube'].forEach(function(k){
     var u=url(p.links&&p.links[k]);
     if(!u&&p.n===0)u=PROFILE[k];           /* episode 0: fall back to the profile */
     if(u)links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+esc(u)+'" rel="noopener"><span class="t">'+
       (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>';
   });
-  if(!links)links='<li><p class="meta" style="margin:0 0 8px">'+(lang==='ja'?'動画は準備中です。投稿したらここに出ます。':'Video coming soon. It will show up here once it\'s posted.')+'</p></li>';
+  if(!links){var rd=p.release?new Date(p.release):null,msg;
+    if(rd&&!isNaN(rd)){var j=new Date(rd.getTime()+9*3600e3),mo=j.getUTCMonth()+1,d=j.getUTCDate(),hh=j.getUTCHours(),mm=('0'+j.getUTCMinutes()).slice(-2);
+      var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      if(rd>Date.now())msg=lang==='ja'?mo+'月'+d+'日 '+hh+':'+mm+' 公開予定':'Video out '+MON[mo-1]+' '+d+', '+((hh%12)||12)+':'+mm+(hh<12?' AM':' PM')+' (Japan time)';
+      else msg=lang==='ja'?'公開しました。下のアカウントから見られます。':'Out now. Watch it on the accounts below.';}
+    else msg=lang==='ja'?'動画は近日公開です。':'Video coming soon.';
+    links='<li><p style="margin:0;padding:14px;background:#e60012;color:#fff;font-weight:900;font-size:18px;line-height:1.35">'+esc(msg)+'</p></li>';}
   if(p.n>0&&!(p.links&&(url(p.links.tiktok)||url(p.links.instagram)||url(p.links.youtube))))['tiktok','instagram','youtube'].forEach(function(k){
     links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+PROFILE[k]+'" rel="noopener"><span class="t">'+
       (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>'});
@@ -702,7 +710,7 @@ function renderCard(n){
     '<div class="card-top"><div><p class="lbl" id="dlg-lbl">'+esc(label(p))+'</p><p class="big">'+p.n+'</p></div>'+
     '<button type="button" class="x" id="dlg-x" aria-label="'+t.close+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 3l12 12M15 3 3 15"/></svg></button></div>'+
     '<p class="who">'+esc(heading(p))+'</p>'+
-    (tip?'<p class="tip">'+esc(tip)+'</p>':'')+
+    (tip||locked?'<p class="tip">'+(locked?(lang==='ja'?'コツは？？？ 公開日に見られます。':'Their tip? ??? Revealed when the video is out.'):esc(tip))+'</p>':'')+
     (meta.length?'<p class="meta">'+meta.join(' · ')+'</p>':'')+
     '<ul class="rows">'+links+'</ul>'+
     (order.length>1?'<div class="nav"><button type="button" data-go="'+(ix>0?order[ix-1]:'')+'"'+(ix>0?'':' disabled')+'>← '+t.prev+'</button>'+
