@@ -483,8 +483,8 @@ html[lang=ja] .card .lbl{font:900 14px/1.2 var(--body);letter-spacing:.06em;padd
     </section>
 
     <footer>
-      <p class="en">Made by Daiki in Tokyo. The count is updated every time a new interview goes up.</p>
-      <p class="ja"><span class="ph">だいき（東京）。</span><span class="ph">新しいインタビューを</span><span class="ph">公開するたびに、</span><span class="ph">数字を更新します。</span></p>
+      <p class="en">Made by Daiki in Tokyo. The count is everyone I've asked and filmed so far. Each video is added once it's posted.</p>
+      <p class="ja"><span class="ph">だいき（東京）。</span><span class="ph">数字は、声をかけて</span><span class="ph">撮影できた人数です。</span><span class="ph">動画は投稿したら</span><span class="ph">追加します。</span></p>
     </footer>
   </div>
 </main>
@@ -691,7 +691,8 @@ function renderCard(n){
     if(u)links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+esc(u)+'" rel="noopener"><span class="t">'+
       (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>';
   });
-  if(!links)['tiktok','instagram','youtube'].forEach(function(k){
+  if(!links)links='<li><p class="meta" style="margin:0 0 8px">'+(lang==='ja'?'動画は準備中です。投稿したらここに出ます。':'Video coming soon. It will show up here once it\'s posted.')+'</p></li>';
+  if(p.n>0&&!(p.links&&(url(p.links.tiktok)||url(p.links.instagram)||url(p.links.youtube))))['tiktok','instagram','youtube'].forEach(function(k){
     links+='<li><a class="row" style="grid-template-columns:1fr 20px" href="'+PROFILE[k]+'" rel="noopener"><span class="t">'+
       (lang==='ja'?PNAME[k]+' で見る':t.watch+PNAME[k])+'</span>'+ARROW+'</a></li>'});
   if(p.place)meta.push(esc(p.place));
