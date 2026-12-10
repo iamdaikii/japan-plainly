@@ -1,15 +1,15 @@
-# 伸びている街頭インタビュー（直近7日・12/10 03:38 JST）
+# 伸びている街頭インタビュー（直近7日・12/11 03:50 JST）
 
 ## いつもより伸びた動画（チャンネルの普段の再生数の何倍か）
-- 3.0倍｜Recess Therapy｜Stay working on yourself!💪 Special episode with carmeloanthony in celebration of the newest season｜11,212回（普段3,694回）｜https://www.youtube.com/watch?v=l4z_93sTP-Q
-- 2.8倍｜Tokyo Lens｜Japanese Forget Expensive Items in "Coin Lockers" Around Tokyo｜107,039回（普段38,105回）｜https://www.youtube.com/watch?v=iDWCUIqTEz8
-- 2.4倍｜Recess Therapy｜Be on the lookout for people who are pretending to be on your team but are not actually on your｜8,694回（普段3,694回）｜https://www.youtube.com/watch?v=9VjgG24G3TQ
-- 2.2倍｜School of Hard Knocks｜Ric Flair Became a Millionaire at 72 🤯｜677,116回（普段305,172回）｜https://www.youtube.com/watch?v=IwgkmufMoc4
-- 1.7倍｜Ask Japanese｜Why they got sucked into Japanese Fantasy｜22,922回（普段13,511回）｜https://www.youtube.com/watch?v=ek0U41glqLg
+- 6.9倍｜Recess Therapy｜My favorite part of waking up is immediately being in a state of fight or flight｜24,724回（普段3,558回）｜https://www.youtube.com/watch?v=XA-Bg5fQZxM
+- 3.2倍｜Recess Therapy｜Stay working on yourself!💪 Special episode with carmeloanthony in celebration of the newest season｜11,403回（普段3,558回）｜https://www.youtube.com/watch?v=l4z_93sTP-Q
+- 2.9倍｜Tokyo Lens｜Japanese Forget Expensive Items in "Coin Lockers" Around Tokyo｜110,723回（普段38,195回）｜https://www.youtube.com/watch?v=iDWCUIqTEz8
+- 2.1倍｜Ask Japanese｜Why they got sucked into Japanese Fantasy｜25,683回（普段12,018回）｜https://www.youtube.com/watch?v=ek0U41glqLg
+- 1.7倍｜School of Hard Knocks｜He Made $90 MILLION in One Year Doing THIS 🤯｜397,570回（普段232,315回）｜https://www.youtube.com/watch?v=6DV-DTpmxZI
 
 ## 今週の検索上位（再生数順）
-- 121,000回｜Three things in Japan that actually scare foreigners 🤯｜https://www.youtube.com/shorts/7BHE707R-Og
-- 67,505回｜世界がハマるニッポン【外国人に聞いてみた】｜"Japan is beyond what I imagined..." Asking Canadian lawyers visiting for the first time about th...｜https://www.youtube.com/watch?v=UqYCM2wNSzI
-- 50,542回｜世界がハマるニッポン【外国人に聞いてみた】｜"Everything in Japan is just too perfect..." Asking an Australian couple visiting Japan for the f...｜https://www.youtube.com/watch?v=JFBTBYNTTnk
-- 44,000回｜Why Japanese people hate tourists 🇯🇵｜https://www.youtube.com/shorts/BIHNKyq6VIo
-- 43,000回｜3 Things in Japan that always Surprise Foreigners! 🇯🇵🤌🏼｜https://www.youtube.com/shorts/i8gxcdjOSjM
+- 69,879回｜世界がハマるニッポン【外国人に聞いてみた】｜"Japan is beyond what I imagined..." Asking Canadian lawyers visiting for the first time about th...｜https://www.youtube.com/watch?v=UqYCM2wNSzI
+- 63,970回｜션 파블로 Sean Pablo｜How has Korea Changed You? | Street Interview｜https://www.youtube.com/watch?v=iYlfxC9AubA
+- 47,518回｜世界がハマるニッポン【外国人に聞いてみた】｜"I was shocked when they stopped me..." Asking an elite German woman visiting Japan for the first...｜https://www.youtube.com/watch?v=uHUf-UEocD8
+- 32,499回｜世界がハマるニッポン【外国人に聞いてみた】｜It’s Not Just America: We Asked Foreigners About the "Reality of Their Home Countries" and the Di...｜https://www.youtube.com/watch?v=LHc_rbpnB98
+- 15,257回｜世界がハマるニッポン【外国人に聞いてみた】｜"Unthinkable in our home country..." We asked elite sisters visiting Japan for the first time abo...｜https://www.youtube.com/watch?v=_6q1aSj7STw
