@@ -1,103 +1,63 @@
 {
- "generated_at": "2026-12-16T17:59:37.886981+00:00",
+ "generated_at": "2026-12-17T17:59:38.150690+00:00",
  "channels_checked": 13,
  "channel_outliers": [
-  {
-   "id": "DGcYoqTzvDc",
-   "title": "Hire this guy ASAP!",
-   "channel": "Recess Therapy",
-   "published": "2026-12-10T16:58:31+00:00",
-   "views": 30577,
-   "thumbnail": "https://i1.ytimg.com/vi/DGcYoqTzvDc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=DGcYoqTzvDc",
-   "ratio": 4.2,
-   "median": 7254,
-   "group": "general",
-   "days_old": 6
-  },
   {
    "id": "asedsJY-Fc0",
    "title": "Couldn’t have said it better myself 🌳 #Sponsored #SubaruShareTheLove",
    "channel": "Recess Therapy",
    "published": "2026-12-14T19:12:44+00:00",
-   "views": 14260,
+   "views": 14643,
    "thumbnail": "https://i2.ytimg.com/vi/asedsJY-Fc0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=asedsJY-Fc0",
    "ratio": 2.0,
-   "median": 7254,
+   "median": 7350,
    "group": "general",
-   "days_old": 1
+   "days_old": 2
   },
   {
    "id": "izRM51oSCtw",
    "title": "He Built Airbnb After 20 Investors Said NO 🤯",
    "channel": "School of Hard Knocks",
    "published": "2026-12-13T18:30:27+00:00",
-   "views": 680117,
+   "views": 749197,
    "thumbnail": "https://i2.ytimg.com/vi/izRM51oSCtw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=izRM51oSCtw",
-   "ratio": 1.7,
-   "median": 394408,
+   "ratio": 1.9,
+   "median": 400431,
    "group": "general",
-   "days_old": 2
+   "days_old": 3
   },
   {
    "id": "1Snjp91hNRY",
    "title": "She Made $2 MILLION in One Hour Selling THIS 🤯",
    "channel": "School of Hard Knocks",
    "published": "2026-12-11T18:34:33+00:00",
-   "views": 645637,
+   "views": 738398,
    "thumbnail": "https://i2.ytimg.com/vi/1Snjp91hNRY/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=1Snjp91hNRY",
-   "ratio": 1.6,
-   "median": 394408,
+   "ratio": 1.8,
+   "median": 400431,
    "group": "general",
-   "days_old": 4
+   "days_old": 5
   }
  ],
  "search_top_week": [
   {
-   "id": "P-uKon4w5Rg",
-   "title": "A half-Russian Japanese showed me a different Tokyo | Things that aren't usually talked about",
-   "channel": "Одно Место",
-   "views": 827898,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=P-uKon4w5Rg",
-   "query": "street interview japan"
-  },
-  {
    "id": "sf_tbqsyB90",
-   "title": "What the #1 Hamburger in Japan had me do",
+   "title": "The #1 Hamburger in Japan",
    "channel": "Paolo fromTOKYO",
-   "views": 424601,
-   "age": "4d ago",
+   "views": 444317,
+   "age": "5d ago",
    "url": "https://www.youtube.com/watch?v=sf_tbqsyB90",
    "query": "asking tourists in tokyo"
-  },
-  {
-   "id": "XV7tDJdchcU",
-   "title": "Christmas Isn't a Holiday in Japan 🇯🇵 KFC, Strawberry Shortcake and the Umeda Lights at age 32",
-   "channel": "Rin Life in Japan (Takarazuka)",
-   "views": 152069,
-   "age": "6d ago",
-   "url": "https://www.youtube.com/watch?v=XV7tDJdchcU",
-   "query": "street interview japan"
-  },
-  {
-   "id": "b-kBDcTBQo0",
-   "title": "how much is your outfit? in Tokyo, Japan / street style fashion / Dec 2026 vol.2",
-   "channel": "JAPAN STREET STYLE【ジャパンストリートスタイル】",
-   "views": 129670,
-   "age": "7d ago",
-   "url": "https://www.youtube.com/watch?v=b-kBDcTBQo0",
-   "query": "street interview japan"
   },
   {
    "id": "2jpiKSQpeMI",
    "title": "\"It's completely different from China and Korea...\" We asked a French college student traveling s...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 39621,
-   "age": "3d ago",
+   "views": 40878,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=2jpiKSQpeMI",
    "query": "asking foreigners in japan"
   },
@@ -105,8 +65,8 @@
    "id": "heYf2JkUWxA",
    "title": "[Finale] Seeing off our first-time visitors at the airport! We asked for their honest thoughts at...",
    "channel": "イチマルク │ FREE RIDE",
-   "views": 35478,
-   "age": "2d ago",
+   "views": 37601,
+   "age": "3d ago",
    "url": "https://www.youtube.com/watch?v=heYf2JkUWxA",
    "query": "asking foreigners in japan"
   },
@@ -114,44 +74,26 @@
    "id": "_6q1aSj7STw",
    "title": "\"Unthinkable in our home country...\" We asked elite sisters visiting Japan for the first time abo...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 35009,
-   "age": "6d ago",
+   "views": 35255,
+   "age": "7d ago",
    "url": "https://www.youtube.com/watch?v=_6q1aSj7STw",
-   "query": "street interview japan"
-  },
-  {
-   "id": "ywRk0N3gWuo",
-   "title": "Think You Know Japan? Prove It! Random Japan Trivia Challenge with Strangers | Street Interview・J...",
-   "channel": "吉田社長 Japan TV",
-   "views": 34176,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=ywRk0N3gWuo",
    "query": "street interview japan"
   },
   {
    "id": "GNTJC_HAQ_g",
    "title": "\"A sight you'd never see in my home country...\" We asked a 59-year-old first-time visitor from Au...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 33544,
-   "age": "2d ago",
+   "views": 34404,
+   "age": "3d ago",
    "url": "https://www.youtube.com/watch?v=GNTJC_HAQ_g",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "UEg71c89Zf4",
-   "title": "The Real Reason There Still Are American Troops in Japan",
-   "channel": "In The Margins",
-   "views": 33512,
-   "age": "6d ago",
-   "url": "https://www.youtube.com/watch?v=UEg71c89Zf4",
    "query": "asking foreigners in japan"
   },
   {
    "id": "8Iswk9NGyeM",
    "title": "[Best of] \"This only happens in Japan...!\" Asking globe-trotting travel experts about their impre...",
    "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 23882,
-   "age": "4d ago",
+   "views": 24665,
+   "age": "5d ago",
    "url": "https://www.youtube.com/watch?v=8Iswk9NGyeM",
    "query": "street interview japan"
   },
@@ -159,82 +101,127 @@
    "id": "CBCzsjeigWk",
    "title": "2.5 Hour of Simple Real-Life Dialogues for Beginner English (A1–A2) | English for Beginners",
    "channel": "Fluent Flow",
-   "views": 23045,
-   "age": "3d ago",
+   "views": 23332,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=CBCzsjeigWk",
    "query": "how do you speak english street interview"
-  },
-  {
-   "id": "er4bYwjY_EQ",
-   "title": "What Japanese People LOVE & HATE About Western Dating",
-   "channel": "Interviewing Japan",
-   "views": 17480,
-   "age": "6d ago",
-   "url": "https://www.youtube.com/watch?v=er4bYwjY_EQ",
-   "query": "street interview japan"
   },
   {
    "id": "lVXLZvAMKR0",
    "title": "I Lose 4 Hours a Day Commuting in Tokyo… Today Was Even Longer! 🇯🇵",
    "channel": "Mao – life abroad in Tokyo",
-   "views": 16780,
-   "age": "3d ago",
+   "views": 23129,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=lVXLZvAMKR0",
    "query": "asking tourists in tokyo"
   },
   {
-   "id": "Lbbozz4nOeI",
-   "title": "how much is your outfit? in Tokyo, Japan / street style fashion / Dec 2026 vol.3",
-   "channel": "JAPAN STREET STYLE【ジャパンストリートスタイル】",
-   "views": 14633,
-   "age": "8h ago",
-   "url": "https://www.youtube.com/watch?v=Lbbozz4nOeI",
+   "id": "er4bYwjY_EQ",
+   "title": "What Japanese People LOVE & HATE About Western Dating",
+   "channel": "Interviewing Japan",
+   "views": 17779,
+   "age": "7d ago",
+   "url": "https://www.youtube.com/watch?v=er4bYwjY_EQ",
    "query": "street interview japan"
   },
   {
-   "id": "KcP1_w3lWQQ",
-   "title": "I Was Wrong About China🇨🇳 | A Japanese Woman’s First Time in Shanghai",
-   "channel": "Ai - Life in Japan",
-   "views": 14019,
-   "age": "7d ago",
-   "url": "https://www.youtube.com/watch?v=KcP1_w3lWQQ",
-   "query": "street interview japan"
+   "id": "oedsaPsLbn0",
+   "title": "\"We were lost after getting off the Shinkansen...\" We asked a Scottish couple in their 60s visiti...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 16152,
+   "age": "7h ago",
+   "url": "https://www.youtube.com/watch?v=oedsaPsLbn0",
+   "query": "asking foreigners in japan"
   },
   {
    "id": "ZCT3yOGmd-I",
    "title": "What Japanese Tourists MUST Know Before Visiting America | The Austin and Arthur Show #219",
    "channel": "The Austin and Arthur Show　",
-   "views": 7531,
-   "age": "2d ago",
+   "views": 9163,
+   "age": "3d ago",
    "url": "https://www.youtube.com/watch?v=ZCT3yOGmd-I",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "aD-NwYyVExo",
+   "title": "💼 Job Interview Vocabulary ｜ Slow and Easy English Story for Beginners",
+   "channel": "English Listening for Beginners ",
+   "views": 8380,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=aD-NwYyVExo",
+   "query": "how do you speak english street interview"
+  },
+  {
+   "id": "ww1lUIrLmSg",
+   "title": "Divorce or Death in Japan: What Happens to Your Spouse Visa",
+   "channel": "Black Tokyo ",
+   "views": 7574,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=ww1lUIrLmSg",
    "query": "asking foreigners in japan"
   },
   {
    "id": "q7RyXKALVBs",
    "title": "I Asked a Japanese Matchmaker Uncomfortable Questions.",
    "channel": "Nick Woolsey ‣ Japan Remotely",
-   "views": 6997,
-   "age": "5d ago",
+   "views": 7533,
+   "age": "6d ago",
    "url": "https://www.youtube.com/watch?v=q7RyXKALVBs",
    "query": "street interview japan"
-  },
-  {
-   "id": "-1kac-WETn8",
-   "title": "\"It’s completely different from China...\" Asking a Russian traveler about her impressions of Japa...",
-   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 5443,
-   "age": "1d ago",
-   "url": "https://www.youtube.com/watch?v=-1kac-WETn8",
-   "query": "asking foreigners in japan"
   },
   {
    "id": "0A8VREygs3g",
    "title": "After Work in Tokyo | A Night Out Alone, Then Back to My Tiny Apartment",
    "channel": "Uncle’s Isekai Diary (Life in Japan)",
-   "views": 4222,
-   "age": "17h ago",
+   "views": 6395,
+   "age": "1d ago",
    "url": "https://www.youtube.com/watch?v=0A8VREygs3g",
    "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "-1kac-WETn8",
+   "title": "\"It’s completely different from China...\" Asking a Russian traveler about her impressions of Japa...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 5961,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=-1kac-WETn8",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "_B-ONoeivbo",
+   "title": "Tokyo in 6D5N: A long-awaited trip with non-stop eating",
+   "channel": "IggyBearAdventures",
+   "views": 4064,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=_B-ONoeivbo",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "1gCFPhKh-CY",
+   "title": "Japan Has Changed: 12 Mistakes That Get Tourists DENIED Entry (2026–2027)",
+   "channel": "Tabi Hints",
+   "views": 3254,
+   "age": "7d ago",
+   "url": "https://www.youtube.com/watch?v=1gCFPhKh-CY",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "RRTowjN-dko",
+   "title": "What Pokémon Cards Are Tourists Buying in Akihabara, Japan? [Japan Street interview]",
+   "channel": "Unfiltered Japan",
+   "views": 1306,
+   "age": "7d ago",
+   "url": "https://www.youtube.com/watch?v=RRTowjN-dko",
+   "query": "street interview japan"
+  },
+  {
+   "id": "uv2WalvsAn4",
+   "title": "Dating & Marriage Tips for International Couples from Two 20-Year-Old Japanese Women | In Search ...",
+   "channel": "슬기로운 국결생활",
+   "views": 1122,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=uv2WalvsAn4",
+   "query": "street interview japan"
   }
  ],
  "errors": []
