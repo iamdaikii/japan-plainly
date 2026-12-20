@@ -108,6 +108,7 @@ footer .wrap{padding-top:14px;padding-bottom:34px}
 .prose .out table{width:100%;border-collapse:collapse;font-size:15.5px;margin:0}.prose .out td{padding:8px 2px;border:0;border-top:1px solid var(--line);vertical-align:top;background:none}
 .out td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.out td small{color:var(--muted);display:block;font-size:13px}
 .out .back{color:var(--kin);font-weight:600}
+.out{scroll-margin-top:130px}
 .pnote{font-size:14.5px;color:var(--muted);margin:0 0 10px;min-height:0}
 .stick{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ai);color:#fff;padding:11px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;text-decoration:none;transform:translateY(110%);transition:transform .2s}
 .stick.on{transform:none}.stick b{font-size:19px;font-variant-numeric:tabular-nums}
@@ -125,18 +126,18 @@ footer .wrap{padding-top:14px;padding-bottom:34px}
 <li><strong>Deposit and key money</strong> are counted in months of rent. The management fee is not included.</li>
 <li><strong>Agency fee</strong> is the months of rent you choose, plus 10% consumption tax. By law the agent can take at most one month’s rent plus tax in total.</li>
 <li><strong>Guarantor company fee</strong> is the percentage you choose of one month’s rent plus management fee. Each company sets its own rate, often between 30% and 100%.</li>
-<li><strong>First rent</strong> is one full month of rent and management fee. If you move in after the 1st, the rest of that month is added. We work it out as the monthly amount divided by 30, for every day from your move-in day to the 30th. Agents use the real number of days in the month, so your figure will differ a little.</li>
+<li><strong>First rent</strong> is one full month of rent and management fee. If you move in after the 1st, the rest of that month is added. We work it out as the monthly amount divided by 30, for every day from your move-in day to the 30th. If you choose the 31st, we count one day. Agents use the real number of days in the month, so your figure will differ a little.</li>
 <li><strong>“Months of rent”</strong> under the total is the total divided by the monthly rent, without the management fee.</li>
 <li><strong>Fire insurance and key change</strong> start at typical amounts as of December 2026. Change them to match your estimate.</li>
 </ul>
 <h2 id="how-to-bring-the-total-down">How to bring the total down</h2>
 <ul>
 <li>Filter for listings with no key money (礼金なし). The deposit comes back; key money doesn’t.</li>
-<li>Look at UR housing (UR賃貸住宅), the public rental agency. UR apartments have no key money, no agency fee, no renewal fee and no guarantor.</li>
+<li>Look at UR housing (UR賃貸住宅), the public rental agency. UR apartments have no key money, no agency fee, no renewal fee and no guarantor. UR asks for a deposit of two months’ rent and has its own income requirements.</li>
 <li>Some agencies charge half a month for the agency fee instead of a full month. Compare agents as well as apartments.</li>
 <li>Ask if the key money or the agency fee can be lowered. It doesn’t always work, but it’s a normal thing to ask.</li>
 <li>Ask about “free rent” (フリーレント), where the first weeks or the first month of rent are free.</li>
-<li>Move in near the start of a month so you don’t pay many extra days.</li>
+<li>Moving in on the 1st, or late in the month, lowers what you pay up front. You still pay rent for every day you live there, so this changes the timing, not the real cost.</li>
 <li>Read every line under “other”. Some extras, like support plans or disinfection, are optional. Ask which ones you can remove.</li>
 </ul>
 <p>Be careful with “zero deposit, zero key money” listings. Some of them charge a fixed cleaning fee when you leave or a penalty for leaving early. Check the contract before you count the saving.</p>
@@ -160,21 +161,22 @@ footer .wrap{padding-top:14px;padding-bottom:34px}
 <script>
 (function(){var $=function(i){return document.getElementById(i)},ids=['rent','mgmt','shiki','rei','agent','guar','ins','key','day','other'];
 var P={typical:{shiki:1,rei:1,agent:1,guar:50},zero:{shiki:0,rei:0,agent:1,guar:50},high:{shiki:2,rei:2,agent:1,guar:100}};
+var off=false,touched=false;function stick(){$('stick').classList.toggle('on',off&&touched&&v('rent')>0)}
 var N={zero:'Listings with no deposit and no key money often add other charges, such as a cleaning fee. Look at your estimate and enter them under “Other fees”.',typical:'',high:''};
 function v(i){var e=$(i),n=parseFloat(e.value),mx=parseFloat(e.max);if(!isFinite(n)||n<0)return 0;if(isFinite(mx)&&n>mx)n=mx;return n}
 function tidy(e){if(e.type!=='number'||e.value==='')return;var n=parseFloat(e.value),mx=parseFloat(e.max);if(!isFinite(n)||n<0)n=0;if(n>mx)n=mx;e.value=Math.round(n)}
 function yen(n){return '\u00a5'+Math.round(n).toLocaleString('en-US')}
 function calc(){var r=v('rent'),m=v('mgmt'),day=v('day')||1,d=day<=1?0:Math.max(1,31-day);
-if(!r){$('rows').innerHTML='';$('tot').textContent='\u2014';$('stot').textContent='';$('sub').textContent='Enter a monthly rent to start.';$('after').textContent='';return}
-var L=[['Deposit','敷金',r*v('shiki'),1],['Key money','礼金',r*v('rei')],['Agency fee, with 10% tax','仲介手数料',r*v('agent')*1.1],['Guarantor company fee','保証料',(r+m)*v('guar')/100],['First full month of rent and management fee','前家賃',r+m],['Rest of the move-in month ('+d+(d===1?' day)':' days)'),'日割り家賃',(r+m)/30*d],['Fire insurance','火災保険',v('ins')],['Key change','鍵交換',v('key')],['Other fees','その他',v('other')]];
+if(!r){$('rows').innerHTML='';$('tot').textContent='\u2014';$('stot').textContent='';$('sub').textContent='Enter a monthly rent to start.';$('after').textContent='';stick();return}
+var L=[['Deposit','敷金',r*v('shiki'),1],['Key money','礼金',r*v('rei')],['Agency fee, with 10% tax','仲介手数料',r*v('agent')*1.1],['Guarantor company fee','保証料',(r+m)*v('guar')/100],[d?'Next month’s rent and management fee':'First month’s rent and management fee','前家賃',r+m],['Rest of the move-in month ('+d+(d===1?' day)':' days)'),'日割り家賃',(r+m)/30*d],['Fire insurance','火災保険',v('ins')],['Key change','鍵交換',v('key')],['Other fees','その他',v('other')]];
 var t=0,back=0,h='';L.forEach(function(x){x[2]=Math.round(x[2]);if(!x[2])return;t+=x[2];if(x[3])back+=x[2];h+='<tr><td>'+x[0]+'<small>'+x[1]+(x[3]?' · you get this back, minus cleaning and repair costs':'')+'</small></td><td'+(x[3]?' class="back"':'')+'>'+yen(x[2])+'</td></tr>'});
 $('rows').innerHTML=h;$('tot').textContent=yen(t);$('stot').textContent=yen(t);
-$('sub').textContent='About '+(t/r).toFixed(1)+' months of rent. '+yen(t-back)+' of this does not come back.';
-$('after').textContent='After you move in: '+yen(r+m)+' a month for rent and management fee.'}
+$('sub').textContent=(r>=10000?'About '+(t/r).toFixed(1)+' months of rent. ':'')+yen(t-back)+' of this does not come back.';
+$('after').textContent='After you move in: '+yen(r+m)+' a month for rent and management fee.';stick()}
 function press(b){[].forEach.call(document.querySelectorAll('.presets button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});$('pnote').textContent=b?N[b.getAttribute('data-p')]:''}
-ids.forEach(function(i){var e=$(i);e.addEventListener('input',function(){if(P.typical.hasOwnProperty(i))press(null);calc()});e.addEventListener('change',function(){tidy(e);calc()})});
-[].forEach.call(document.querySelectorAll('.presets button'),function(b){b.addEventListener('click',function(){var p=P[b.getAttribute('data-p')];for(var k in p)$(k).value=p[k];press(b);calc()})});
-if('IntersectionObserver' in window){new IntersectionObserver(function(en){$('stick').classList.toggle('on',!en[0].isIntersecting&&v('rent')>0)}).observe($('result'))}
+ids.forEach(function(i){var e=$(i);e.addEventListener('input',function(){touched=true;if(P.typical.hasOwnProperty(i))press(null);calc()});e.addEventListener('change',function(){tidy(e);calc()})});
+[].forEach.call(document.querySelectorAll('.presets button'),function(b){b.addEventListener('click',function(){var p=P[b.getAttribute('data-p')];touched=true;for(var k in p)$(k).value=p[k];press(b);calc()})});
+if('IntersectionObserver' in window){new IntersectionObserver(function(en){off=!en[0].isIntersecting;stick()}).observe($('result'))}
 calc()})();
 </script>
 </body></html>
