@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japan Apartment Move-In Cost Calculator: Deposit, Key Money and Fees | Japan, Plainly</title><meta name="description" content="Free calculator for the up-front cost of renting an apartment in Japan: deposit (shikikin), key money (reikin), agency fee, guarantor fee, insurance and first rent.">
+<link rel="canonical" href="https://iamdaikii.github.io/japan-plainly/japan-apartment-move-in-cost-calculator/"><meta property="og:title" content="Japan Apartment Move-In Cost Calculator: Deposit, Key Money and Fees | Japan, Plainly">
+<meta property="og:description" content="Free calculator for the up-front cost of renting an apartment in Japan: deposit (shikikin), key money (reikin), agency fee, guarantor fee, insurance and first rent."><meta property="og:url" content="https://iamdaikii.github.io/japan-plainly/japan-apartment-move-in-cost-calculator/"><meta property="og:type" content="article">
+<meta name="theme-color" content="#1f3a5f"><link rel="alternate" type="application/rss+xml" href="https://iamdaikii.github.io/japan-plainly/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet"><style>:root{--washi:#f6f1e7;--paper:#fffdf8;--sumi:#1c1a17;--muted:#6a6358;--line:#e2d9c8;--shu:#c0392b;--ai:#1f3a5f;--ai2:#28496f;--kin:#a8833a}
+@media (prefers-color-scheme:dark){:root{--washi:#15140f;--paper:#1d1b16;--sumi:#ece6da;--muted:#a59d8f;--line:#33302a;--shu:#e0604e;--ai:#16263b;--ai2:#1d3150;--kin:#c9a35a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;background:var(--washi);color:var(--sumi);font:17px/1.75 Inter,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--shu)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.narrow{max-width:720px}
+h1,h2,h3,.t,.big,.tate,.hanko,.tk,.badge{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+/* header + tabs */
+.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;height:58px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--sumi);text-decoration:none;font-weight:600;font-size:17px;letter-spacing:.01em}
+.hanko{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;background:var(--shu);color:#fff;font-weight:800;font-size:18px;border-radius:4px;line-height:1}
+.hanko.sm{width:22px;height:22px;font-size:13px;margin-right:8px;vertical-align:-4px}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;display:flex;align-items:center;gap:7px;padding:10px 14px 12px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;border-bottom:3px solid transparent}
+.tabs a .tk{font-size:17px;color:var(--kin)}
+.tabs a.on{color:var(--sumi);border-bottom-color:var(--shu)}
+.tabs a.on .tk{color:var(--shu)}
+/* seigaiha wave pattern */
+.hero,.chero,.nami{background-color:var(--ai);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.10' stroke-width='2'%3E%3Cpath id='a' d='M0 40a40 40 0 0 1 80 0M8 40a32 32 0 0 1 64 0M16 40a24 24 0 0 1 48 0M24 40a16 16 0 0 1 32 0M32 40a8 8 0 0 1 16 0'/%3E%3Cpath d='M-40 20a40 40 0 0 1 80 0M-32 20a32 32 0 0 1 64 0M-24 20a24 24 0 0 1 48 0M-16 20a16 16 0 0 1 32 0M-8 20a8 8 0 0 1 16 0M40 20a40 40 0 0 1 80 0M48 20a32 32 0 0 1 64 0M56 20a24 24 0 0 1 48 0M64 20a16 16 0 0 1 32 0M72 20a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");color:#f6f1e7}
+.hero{padding:46px 0 52px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--shu);opacity:.92}
+.herogrid{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;position:relative;z-index:1}
+.eyebrow{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#d9c9a6}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 14px;font-weight:800}
+.lead{margin:0;max-width:34em;color:#e7dfcf;font-size:17px}
+.tate{writing-mode:vertical-rl;font-size:40px;font-weight:800;line-height:1.25;letter-spacing:.15em;color:#fff;opacity:.95}
+/* section headings with a short vermilion rule */
+.sec{font-size:22px;margin:40px 0 16px;display:flex;align-items:center;gap:12px}
+.sec::before{content:"";width:22px;height:3px;background:var(--shu)}
+/* topics */
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.topic{display:flex;flex-direction:column;min-width:0;padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--sumi)}
+.topic .big{font-size:40px;line-height:1;color:var(--shu);font-weight:800;margin-bottom:8px}
+.topic .tl{font-weight:600;font-size:17px}
+.topic .tl em{font-style:normal;color:var(--muted);font-weight:400;font-size:13px;margin-left:8px}
+.topic .tb{font-size:13.5px;line-height:1.5;color:var(--muted)}
+/* cards */
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+.card{position:relative;display:block;padding:18px 18px 18px 66px;background:var(--paper);border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--sumi)}
+.card:hover{border-color:var(--shu)}
+.badge{position:absolute;left:16px;top:18px;width:36px;height:36px;border:2px solid var(--shu);color:var(--shu);border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+.badge.sm{position:static;display:inline-flex;width:24px;height:24px;font-size:13px;margin-right:8px;border-width:1.5px}
+.card .ct{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card .t{display:block;font-size:20px;line-height:1.35;font-weight:800;margin:4px 0 6px}
+.card .d{display:block;font-size:15px;line-height:1.55;color:var(--muted)}
+/* category hero */
+.chero{padding:34px 0}
+.chero .wrap{display:flex;gap:20px;align-items:center}
+.chero .big{font-size:84px;line-height:1;font-weight:800;color:#fff;background:var(--shu);padding:10px 16px;border-radius:6px}
+.chero h1{margin:0;font-size:34px}
+.empty{color:var(--muted)}
+/* article */
+article{padding-top:22px}
+.crumb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted);margin:0 0 8px}
+.crumb a{display:flex;align-items:center;color:var(--sumi);text-decoration:none;font-weight:500}
+article h1{font-size:32px;line-height:1.25;margin:6px 0 20px;font-weight:800}
+.toc{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--ai2);border-radius:4px;padding:12px 16px;margin:0 0 24px;font-size:15px}
+.toc summary{font-weight:600;cursor:pointer}
+.toc ol{margin:8px 0 0;padding-left:20px}
+.toc a{color:var(--sumi);text-decoration:none}
+.prose h2{font-size:24px;line-height:1.3;margin:40px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.prose h3{font-size:19px;margin:26px 0 6px}
+.prose table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto;margin:14px 0}
+.prose th,.prose td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.prose th{background:var(--paper)}
+.prose blockquote{margin:16px 0;padding:6px 16px;border-left:3px solid var(--shu);background:var(--paper)}
+.prose li{margin:4px 0}
+.product{margin:40px 0;padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:6px;box-shadow:0 0 0 4px var(--washi),0 0 0 5px var(--line)}
+.pk{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.product .n{font-family:"Shippori Mincho",serif;font-weight:800;font-size:21px;line-height:1.35;margin:10px 0 6px}
+.btn{display:inline-block;margin-top:6px;padding:11px 20px;background:var(--shu);color:#fff;text-decoration:none;font-weight:600;border-radius:4px}
+.related .grid{margin-bottom:10px}
+/* footer */
+footer{margin-top:56px;background:var(--paper);border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.nami{height:26px}
+footer .wrap{padding-top:14px;padding-bottom:34px}
+.fb{font-weight:600;color:var(--sumi)}
+@media (min-width:760px){
+ .hero{padding:72px 0 80px}.hero h1{font-size:56px}.tate{font-size:56px}
+ .hero::after{width:360px;height:360px;right:-80px;top:-90px}
+ .topics{grid-template-columns:repeat(4,1fr)}
+ .topic .big{font-size:56px}
+ .grid{grid-template-columns:1fr 1fr}
+ article h1{font-size:40px}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Japan Apartment Move-In Cost Calculator: Deposit, Key Money and Fees", "description": "Free calculator for the up-front cost of renting an apartment in Japan: deposit (shikikin), key money (reikin), agency fee, guarantor fee, insurance and first rent.", "url": "https://iamdaikii.github.io/japan-plainly/japan-apartment-move-in-cost-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "author": {"@type": "Person", "name": "Daiki"}}</script><style>
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;margin:22px 0}
+.calc fieldset{border:0;padding:0;margin:0 0 6px}.calc legend{font-weight:600;padding:0;margin-bottom:8px}
+.f{display:grid;grid-template-columns:1fr 150px;gap:6px 12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.f label{font-weight:500}.f small{display:block;color:var(--muted);font-weight:400;font-size:13.5px;line-height:1.4}
+.f input,.f select{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--washi);color:var(--sumi);text-align:right}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.presets button{font:inherit;font-size:14.5px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--washi);color:var(--sumi);cursor:pointer}
+.presets button[aria-pressed=true]{background:var(--ai);color:#fff;border-color:var(--ai)}
+.out{background:var(--paper);border:2px solid var(--ai);border-radius:10px;padding:18px;margin:22px 0}
+.out .tot{font-family:"Shippori Mincho",serif;font-size:38px;font-weight:800;line-height:1.2;margin:2px 0}
+.out .sub{color:var(--muted);margin:0 0 10px}
+.prose .out table{width:100%;border-collapse:collapse;font-size:15.5px;margin:0}.prose .out td{padding:8px 2px;border:0;border-top:1px solid var(--line);vertical-align:top;background:none}
+.out td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.out td small{color:var(--muted);display:block;font-size:13px}
+.out .back{color:var(--kin);font-weight:600}
+.out{scroll-margin-top:130px}
+.pnote{font-size:14.5px;color:var(--muted);margin:0 0 10px;min-height:0}
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ai);color:#fff;padding:11px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;text-decoration:none;transform:translateY(110%);transition:transform .2s}
+.stick.on{transform:none}.stick b{font-size:19px;font-variant-numeric:tabular-nums}
+@media(min-width:900px){.stick{display:none}}
+@media(max-width:480px){.f{grid-template-columns:1fr 118px}.out .tot{font-size:32px}}
+</style></head><body>
+<header class="top"><div class="wrap bar"><a class="brand" href="https://iamdaikii.github.io/japan-plainly/"><span class="hanko">案</span><span>Japan, Plainly</span></a></div>
+<div class="wrap"><nav class="tabs" aria-label="Topics"><a href="https://iamdaikii.github.io/japan-plainly/"><span class="tk">全</span>All</a><a href="https://iamdaikii.github.io/japan-plainly/travel/"><span class="tk">旅</span>Travel</a><a href="https://iamdaikii.github.io/japan-plainly/living/" class=on aria-current=page><span class="tk">暮</span>Living</a><a href="https://iamdaikii.github.io/japan-plainly/food/"><span class="tk">食</span>Food</a><a href="https://iamdaikii.github.io/japan-plainly/language/"><span class="tk">語</span>Language</a></nav></div></header>
+<main><div class="wrap narrow"><article><p class="crumb"><a href="https://iamdaikii.github.io/japan-plainly/living/"><span class="badge sm">暮</span>Living</a><span>2026-12-20 · Free tool</span></p><h1>Japan Apartment Move-In Cost Calculator: Deposit, Key Money and Fees</h1><div class="prose"><p>Renting an apartment in Japan costs much more in the first month than in any month after it. Several one-time fees are added to the first rent. Together they often come to four to six months’ rent, less for a listing with no deposit and no key money, and more for an expensive one. Use this calculator to see the total before you choose a listing.</p>
+<p>It’s free, it runs in your browser, and nothing you type is sent anywhere.</p>
+<div class="calc"><fieldset><legend>Start from a typical case</legend><div class="presets"><button type="button" data-p="typical" aria-pressed="true">Typical</button><button type="button" data-p="zero" aria-pressed="false">Zero deposit, zero key money</button><button type="button" data-p="high" aria-pressed="false">Expensive case</button></div><p class="pnote" id="pnote"></p></fieldset><div class="f"><label for="rent">Monthly rent (¥)<small>家賃 <em>yachin</em></small></label><input id="rent" type="number" inputmode="numeric" min="0" max="5000000" step="1000" value="80000"></div><div class="f"><label for="mgmt">Monthly management fee (¥)<small>管理費 / 共益費 <em>kanrihi / kyōekihi</em>. Enter 0 if none.</small></label><input id="mgmt" type="number" inputmode="numeric" min="0" max="500000" step="500" value="5000"></div><div class="f"><label for="shiki">Deposit<small>敷金 <em>shikikin</em>. You get it back, minus cleaning and repair costs. A pet or a second tenant often adds a month.</small></label><select id="shiki"><option value="0">0 months</option><option value="0.5">0.5 month</option><option value="1" selected>1 month</option><option value="1.5">1.5 months</option><option value="2">2 months</option><option value="3">3 months</option></select></div><div class="f"><label for="rei">Key money<small>礼金 <em>reikin</em>. A payment to the landlord. Not returned.</small></label><select id="rei"><option value="0">0 months</option><option value="0.5">0.5 month</option><option value="1" selected>1 month</option><option value="1.5">1.5 months</option><option value="2">2 months</option><option value="3">3 months</option></select></div><div class="f"><label for="agent">Agency fee<small>仲介手数料 <em>chūkai tesūryō</em>. 10% tax is added.</small></label><select id="agent"><option value="0">None</option><option value="0.5">0.5 month</option><option value="1" selected>1 month</option></select></div><div class="f"><label for="guar">Guarantor company fee<small>保証料 <em>hoshōryō</em>. A percentage of one month’s rent plus management fee.</small></label><select id="guar"><option value="0">None</option><option value="30">30%</option><option value="50" selected>50%</option><option value="80">80%</option><option value="100">100%</option></select></div><div class="f"><label for="ins">Fire insurance (¥)<small>火災保険 <em>kasai hoken</em>. Usually for 2 years.</small></label><input id="ins" type="number" inputmode="numeric" min="0" max="200000" step="1000" value="18000"></div><div class="f"><label for="key">Key change fee (¥)<small>鍵交換費用 <em>kagi kōkan hiyō</em></small></label><input id="key" type="number" inputmode="numeric" min="0" max="200000" step="1000" value="20000"></div><div class="f"><label for="day">Move-in day of the month<small>日割り家賃 <em>hiwari yachin</em>. If you move in after the 1st, agents often charge the rest of that month plus the next full month.</small></label><select id="day"><option value="1" selected>1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option><option value="5">5th</option><option value="6">6th</option><option value="7">7th</option><option value="8">8th</option><option value="9">9th</option><option value="10">10th</option><option value="11">11th</option><option value="12">12th</option><option value="13">13th</option><option value="14">14th</option><option value="15">15th</option><option value="16">16th</option><option value="17">17th</option><option value="18">18th</option><option value="19">19th</option><option value="20">20th</option><option value="21">21st</option><option value="22">22nd</option><option value="23">23rd</option><option value="24">24th</option><option value="25">25th</option><option value="26">26th</option><option value="27">27th</option><option value="28">28th</option><option value="29">29th</option><option value="30">30th</option><option value="31">31st</option></select></div><div class="f"><label for="other">Other fees on the estimate (¥)<small>Anything else on your estimate, such as a cleaning fee, a disinfection fee (消毒料) or a 24-hour support plan. Enter 0 if none.</small></label><input id="other" type="number" inputmode="numeric" min="0" max="1000000" step="1000" value="0"></div></div><div class="out" id="result"><p class="sub">Estimated move-in cost</p><p class="tot" id="tot" aria-live="polite"></p><p class="sub" id="sub"></p><table><tbody id="rows"></tbody></table><p class="sub" id="after" style="margin:10px 0 0"></p></div><a class="stick" id="stick" href="#result"><span>Move-in cost · see breakdown</span><b id="stot"></b></a>
+<p>This is an estimate. The real figure is the written estimate from the agent. Ask for the <em>shoki hiyō no mitsumori</em> (初期費用の見積もり) before you apply. Each row above shows the Japanese word you’ll see on that estimate, so you can match them line by line and type in the real numbers.</p>
+<h2 id="how-the-numbers-are-worked-out">How the numbers are worked out</h2>
+<ul>
+<li><strong>Deposit and key money</strong> are counted in months of rent. The management fee is not included.</li>
+<li><strong>Agency fee</strong> is the months of rent you choose, plus 10% consumption tax. By law the agent can take at most one month’s rent plus tax in total.</li>
+<li><strong>Guarantor company fee</strong> is the percentage you choose of one month’s rent plus management fee. Each company sets its own rate, often between 30% and 100%.</li>
+<li><strong>First rent</strong> is one full month of rent and management fee. If you move in after the 1st, the rest of that month is added. We work it out as the monthly amount divided by 30, for every day from your move-in day to the 30th. If you choose the 31st, we count one day. Agents use the real number of days in the month, so your figure will differ a little.</li>
+<li><strong>“Months of rent”</strong> under the total is the total divided by the monthly rent, without the management fee.</li>
+<li><strong>Fire insurance and key change</strong> start at typical amounts as of December 2026. Change them to match your estimate.</li>
+</ul>
+<h2 id="how-to-bring-the-total-down">How to bring the total down</h2>
+<ul>
+<li>Filter for listings with no key money (礼金なし). The deposit comes back; key money doesn’t.</li>
+<li>Look at UR housing (UR賃貸住宅), the public rental agency. UR apartments have no key money, no agency fee, no renewal fee and no guarantor. UR asks for a deposit of two months’ rent and has its own income requirements.</li>
+<li>Some agencies charge half a month for the agency fee instead of a full month. Compare agents as well as apartments.</li>
+<li>Ask if the key money or the agency fee can be lowered. It doesn’t always work, but it’s a normal thing to ask.</li>
+<li>Ask about “free rent” (フリーレント), where the first weeks or the first month of rent are free.</li>
+<li>Moving in on the 1st, or late in the month, lowers what you pay up front. You still pay rent for every day you live there, so this changes the timing, not the real cost.</li>
+<li>Read every line under “other”. Some extras, like support plans or disinfection, are optional. Ask which ones you can remove.</li>
+</ul>
+<p>Be careful with “zero deposit, zero key money” listings. Some of them charge a fixed cleaning fee when you leave or a penalty for leaving early. Check the contract before you count the saving.</p>
+<p>In Osaka and other parts of western Japan, some contracts keep a fixed part of the deposit when you leave. This is called <em>shikibiki</em> (敷引き). If your contract has it, that part does not come back.</p>
+<h2 id="when-and-how-you-pay">When and how you pay</h2>
+<p>The move-in cost is usually paid in one bank transfer after you pass screening and before you get the keys. Some agents accept a credit card, but many don’t. If you’re moving from abroad, ask the agent early how you can pay and by which date.</p>
+<h2 id="costs-that-come-later">Costs that come later</h2>
+<p>These are not in the total above, but plan for them:</p>
+<ul>
+<li>A renewal fee (更新料, <em>kōshinryō</em>) of about one month’s rent every two years is common in the Tokyo area.</li>
+<li>Many guarantor companies charge a yearly renewal fee, often around ¥10,000.</li>
+<li>Moving, furniture and appliances. Most apartments in Japan come empty, often with no lights, curtains, fridge or washing machine.</li>
+</ul>
+<h2 id="want-the-whole-process-explained">Want the whole process explained?</h2>
+<p>Read <a href="https://iamdaikii.github.io/japan-plainly/how-to-rent-an-apartment-in-japan-as-a-foreigner/">How to Rent an Apartment in Japan as a Foreigner</a> for the steps from viewing to keys, the documents you need and how screening works.</p>
+</div><aside class="product"><div class="pk"><span class="hanko">冊</span><span>The full guide</span></div><p class="n">Renting an Apartment in Japan</p><p>The whole Japanese rental process in order, from reading a listing to getting your deposit back, with checklists and phrases for each step.</p><a class="btn" href="https://iamdaikii.gumroad.com/l/pdwgvwo">See the guide</a></aside></article><section class="related"><h2 class="sec"><span>Read next</span></h2><div class="grid"><a class="card" href="https://iamdaikii.github.io/japan-plainly/why-are-japanese-houses-so-cold/"><span class="badge">暮</span><span class="ct">Living · 6 min read</span><span class="t">Why Are Japanese Houses So Cold? How to Stay Warm for Less</span><span class="d">Why Japanese homes are cold in winter, what each heater costs per hour, the air conditioner remote words in Japanese, and how to stop condensation and mould.</span></a><a class="card" href="https://iamdaikii.github.io/japan-plainly/how-to-rent-an-apartment-in-japan-as-a-foreigner/"><span class="badge">暮</span><span class="ct">Living · 6 min read</span><span class="t">How to Rent an Apartment in Japan as a Foreigner</span><span class="d">How to rent an apartment in Japan as a foreigner: move-in costs like reikin and shikikin, guarantor companies, documents, screening and the contract.</span></a><a class="card" href="https://iamdaikii.github.io/japan-plainly/japan-restaurant-allergen-chart-finder/"><span class="badge">食</span><span class="ct">Food · Free tool</span><span class="t">Japan Restaurant Allergen Chart Finder: Official Charts for 23 Chains</span><span class="d">Direct links to the official allergen chart for 23 restaurant chains in Japan, with the language, the format and how many allergens each chart covers.</span></a></div></section></div></main>
+<footer><div class="nami"></div><div class="wrap">
+<p class="fb"><span class="hanko sm">案</span>Japan, Plainly</p>
+<p>Straight answers about Japan, written in Tokyo. Prices and rules change; check official sources before you go.</p>
+<p><a href="https://iamdaikii.gumroad.com">Printable guides</a> · <a href="https://askdaiki.substack.com">Newsletter: Why Japan Does That</a> · <a href="https://iamdaikii.github.io/japan-plainly/feed.xml">RSS</a></p></div></footer>
+
+<script>
+(function(){var $=function(i){return document.getElementById(i)},ids=['rent','mgmt','shiki','rei','agent','guar','ins','key','day','other'];
+var P={typical:{shiki:1,rei:1,agent:1,guar:50},zero:{shiki:0,rei:0,agent:1,guar:50},high:{shiki:2,rei:2,agent:1,guar:100}};
+var off=false,touched=false;function stick(){$('stick').classList.toggle('on',off&&touched&&v('rent')>0)}
+var N={zero:'Listings with no deposit and no key money often add other charges, such as a cleaning fee. Look at your estimate and enter them under “Other fees”.',typical:'',high:''};
+function v(i){var e=$(i),n=parseFloat(e.value),mx=parseFloat(e.max);if(!isFinite(n)||n<0)return 0;if(isFinite(mx)&&n>mx)n=mx;return n}
+function tidy(e){if(e.type!=='number'||e.value==='')return;var n=parseFloat(e.value),mx=parseFloat(e.max);if(!isFinite(n)||n<0)n=0;if(n>mx)n=mx;e.value=Math.round(n)}
+function yen(n){return '\u00a5'+Math.round(n).toLocaleString('en-US')}
+function calc(){var r=v('rent'),m=v('mgmt'),day=v('day')||1,d=day<=1?0:Math.max(1,31-day);
+if(!r){$('rows').innerHTML='';$('tot').textContent='\u2014';$('stot').textContent='';$('sub').textContent='Enter a monthly rent to start.';$('after').textContent='';stick();return}
+var L=[['Deposit','敷金',r*v('shiki'),1],['Key money','礼金',r*v('rei')],['Agency fee, with 10% tax','仲介手数料',r*v('agent')*1.1],['Guarantor company fee','保証料',(r+m)*v('guar')/100],[d?'Next month’s rent and management fee':'First month’s rent and management fee','前家賃',r+m],['Rest of the move-in month ('+d+(d===1?' day)':' days)'),'日割り家賃',(r+m)/30*d],['Fire insurance','火災保険',v('ins')],['Key change','鍵交換',v('key')],['Other fees','その他',v('other')]];
+var t=0,back=0,h='';L.forEach(function(x){x[2]=Math.round(x[2]);if(!x[2])return;t+=x[2];if(x[3])back+=x[2];h+='<tr><td>'+x[0]+'<small>'+x[1]+(x[3]?' · you get this back, minus cleaning and repair costs':'')+'</small></td><td'+(x[3]?' class="back"':'')+'>'+yen(x[2])+'</td></tr>'});
+$('rows').innerHTML=h;$('tot').textContent=yen(t);$('stot').textContent=yen(t);
+$('sub').textContent=(r>=10000?'About '+(t/r).toFixed(1)+' months of rent. ':'')+yen(t-back)+' of this does not come back.';
+$('after').textContent='After you move in: '+yen(r+m)+' a month for rent and management fee.';stick()}
+function press(b){[].forEach.call(document.querySelectorAll('.presets button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});$('pnote').textContent=b?N[b.getAttribute('data-p')]:''}
+ids.forEach(function(i){var e=$(i);e.addEventListener('input',function(){touched=true;if(P.typical.hasOwnProperty(i))press(null);calc()});e.addEventListener('change',function(){tidy(e);calc()})});
+[].forEach.call(document.querySelectorAll('.presets button'),function(b){b.addEventListener('click',function(){var p=P[b.getAttribute('data-p')];touched=true;for(var k in p)$(k).value=p[k];press(b);calc()})});
+if('IntersectionObserver' in window){new IntersectionObserver(function(en){off=!en[0].isIntersecting;stick()}).observe($('result'))}
+calc()})();
+</script>
+</body></html>
