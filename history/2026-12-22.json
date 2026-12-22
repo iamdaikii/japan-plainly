@@ -1,0 +1,228 @@
+{
+ "generated_at": "2026-12-22T22:17:56.824191+00:00",
+ "channels_checked": 13,
+ "channel_outliers": [
+  {
+   "id": "zk5XZIQoCt8",
+   "title": "Inside Japan's CREEPIEST Bathhouse... before it disappears",
+   "channel": "Tokyo Lens",
+   "published": "2026-12-19T16:15:29+00:00",
+   "views": 223800,
+   "thumbnail": "https://i3.ytimg.com/vi/zk5XZIQoCt8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zk5XZIQoCt8",
+   "ratio": 5.6,
+   "median": 40278,
+   "group": "japan",
+   "days_old": 3
+  },
+  {
+   "id": "isw6O3uT8oo",
+   "title": "He Made $5 MILLION in One Day Doing THIS 🤯",
+   "channel": "School of Hard Knocks",
+   "published": "2026-12-17T17:06:16+00:00",
+   "views": 1575105,
+   "thumbnail": "https://i2.ytimg.com/vi/isw6O3uT8oo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=isw6O3uT8oo",
+   "ratio": 3.5,
+   "median": 453167,
+   "group": "general",
+   "days_old": 5
+  },
+  {
+   "id": "3JXk7yBszYw",
+   "title": "She Made $5 MILLION in 4 Hours Doing THIS 🤯",
+   "channel": "School of Hard Knocks",
+   "published": "2026-12-18T19:02:46+00:00",
+   "views": 1024402,
+   "thumbnail": "https://i4.ytimg.com/vi/3JXk7yBszYw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=3JXk7yBszYw",
+   "ratio": 2.3,
+   "median": 453167,
+   "group": "general",
+   "days_old": 4
+  }
+ ],
+ "search_top_week": [
+  {
+   "id": "7-y9YZ3kzl4",
+   "title": "A Tokyo Worker’s Christmas 🇯🇵 | Sparkling Lights After Work, KFC & Sushi for Dinner 🎄",
+   "channel": "asuka🇯🇵",
+   "views": 92350,
+   "age": "3d ago",
+   "url": "https://www.youtube.com/watch?v=7-y9YZ3kzl4",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "DFwGyaJ21-Q",
+   "title": "[Random Street Interview: Russian Passerby] Visited Taiwan Once and Decided to Move the Whole Fam...",
+   "channel": "Broccoli Vlog / 花椰菜 Vlog",
+   "views": 77065,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=DFwGyaJ21-Q",
+   "query": "street interview english"
+  },
+  {
+   "id": "oedsaPsLbn0",
+   "title": "\"We were lost after getting off the Shinkansen...\" We asked a Scottish couple in their 60s visiti...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 32705,
+   "age": "5d ago",
+   "url": "https://www.youtube.com/watch?v=oedsaPsLbn0",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "K2lrKpBzwyc",
+   "title": "\"I wish I’d come to Japan sooner...\" Interviewing an American couple in their 60s visiting Japan ...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 26984,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=K2lrKpBzwyc",
+   "query": "street interview japan"
+  },
+  {
+   "id": "H32XErGXvUY",
+   "title": "Broke Man Misses Job Interview to Fix a Stranger's Car, Not Knowing She's the CEO | Full Drama Film",
+   "channel": "Golden Divide",
+   "views": 17607,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=H32XErGXvUY",
+   "query": "street interview english"
+  },
+  {
+   "id": "mrFPJ0e99YY",
+   "title": "REAL Christmas CONVERSATIONS with British People | Easy English 242",
+   "channel": "Easy English",
+   "views": 15641,
+   "age": "5d ago",
+   "url": "https://www.youtube.com/watch?v=mrFPJ0e99YY",
+   "query": "street interview english"
+  },
+  {
+   "id": "aD-NwYyVExo",
+   "title": "💼 Job Interview Vocabulary ｜ Slow and Easy English Story for Beginners",
+   "channel": "English Listening for Beginners ",
+   "views": 11336,
+   "age": "6d ago",
+   "url": "https://www.youtube.com/watch?v=aD-NwYyVExo",
+   "query": "street interview english"
+  },
+  {
+   "id": "d9xycM4x-vc",
+   "title": "Can Japanese Girls Make Their First Road Trip Friend in Hakone with ZERO English?! 🌍👭",
+   "channel": "1Day 1Friend",
+   "views": 9825,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=d9xycM4x-vc",
+   "query": "street interview english"
+  },
+  {
+   "id": "0HoD9bAKL6I",
+   "title": "\"I would have given up my career just to come here...\" I asked a Finnish woman living in Japan ab...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 8447,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=0HoD9bAKL6I",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "W9nC7zMc1xM",
+   "title": "\"Is That Your Husband?\" Chad's Miami Street Interviews",
+   "channel": "ChadGPT",
+   "views": 3469,
+   "age": "5d ago",
+   "url": "https://www.youtube.com/watch?v=W9nC7zMc1xM",
+   "query": "street interview english"
+  },
+  {
+   "id": "0IneT4iu1Ac",
+   "title": "Thrifting in Tokyo! US vs Japan Fashion Differences 🇯🇵[Shimokitazawa Street interview]",
+   "channel": "Unfiltered Japan",
+   "views": 1658,
+   "age": "5d ago",
+   "url": "https://www.youtube.com/watch?v=0IneT4iu1Ac",
+   "query": "street interview japan"
+  },
+  {
+   "id": "5BXQl1UCkQQ",
+   "title": "Daily Life in Japan | Christmas Alone, When Living Alone Gets Hard",
+   "channel": "miki",
+   "views": 1587,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=5BXQl1UCkQQ",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "ga3xLGQgvMw",
+   "title": "A day in Tokyo | Coffee Shops, Art Exhibitions, Manga Expos | Tokyo Station and Shibuya",
+   "channel": "Annie & Rodri",
+   "views": 689,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=ga3xLGQgvMw",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "MKwpwVFHF0M",
+   "title": "6 Year old's English Surprised Tourist 😍| English Speaking Practice",
+   "channel": "SAK Creates",
+   "views": 558,
+   "age": "7d ago",
+   "url": "https://www.youtube.com/watch?v=MKwpwVFHF0M",
+   "query": "how do you speak english street interview"
+  },
+  {
+   "id": "F5lsMMxFS2E",
+   "title": "Sonia Ellis talks Overgeared, Jishuka, accents, & more! | Interview (2026)",
+   "channel": "Abdullah Qutbeddeen",
+   "views": 397,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=F5lsMMxFS2E",
+   "query": "how do you speak english street interview"
+  },
+  {
+   "id": "zzqnhztK61k",
+   "title": "I Got Lost in Japan… She Asked Me TO STAY",
+   "channel": "ZerryMarry",
+   "views": 372,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=zzqnhztK61k",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "3TjgZy1dyKU",
+   "title": "Speak English Smoothly Without Translating | 1 Hour of Shadowing & Real-Life Speaking Practice",
+   "channel": "Listen Like A Local",
+   "views": 111,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=3TjgZy1dyKU",
+   "query": "how do you speak english street interview"
+  },
+  {
+   "id": "kX4ieS86pIA",
+   "title": "Japan or Home: Which Wins at Food, Fashion and Making Friends?",
+   "channel": "Alex Sidequests",
+   "views": 45,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=kX4ieS86pIA",
+   "query": "asking foreigners in japan"
+  },
+  {
+   "id": "xOIeJoFBmGU",
+   "title": "Greek people speak English ? (Street interviews  Thessaloniki)",
+   "channel": "Jordan la pêche ",
+   "views": 42,
+   "age": "5d ago",
+   "url": "https://www.youtube.com/watch?v=xOIeJoFBmGU",
+   "query": "street interview english"
+  },
+  {
+   "id": "qGAuYuXEbMQ",
+   "title": "UAS English Unnes On The Street",
+   "channel": "Hanifan Nur Firdaus",
+   "views": 35,
+   "age": "7d ago",
+   "url": "https://www.youtube.com/watch?v=qGAuYuXEbMQ",
+   "query": "street interview english"
+  }
+ ],
+ "errors": []
+}
