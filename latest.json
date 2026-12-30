@@ -1,85 +1,72 @@
 {
- "generated_at": "2026-12-29T22:47:29.462596+00:00",
+ "generated_at": "2026-12-30T23:48:38.121065+00:00",
  "channels_checked": 13,
  "channel_outliers": [
   {
-   "id": "TegjOZpNSmI",
-   "title": "Being Brave with the Jumanji: Open World Cast | Recess Therapy",
-   "channel": "Recess Therapy",
-   "published": "2026-12-23T15:30:26+00:00",
-   "views": 38893,
-   "thumbnail": "https://i1.ytimg.com/vi/TegjOZpNSmI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=TegjOZpNSmI",
-   "ratio": 4.3,
-   "median": 9020,
+   "id": "EkXFrY-TYcY",
+   "title": "What Do NBA Players Do For a Living?",
+   "channel": "Ted Zhar",
+   "published": "2026-12-25T18:22:08+00:00",
+   "views": 3138,
+   "thumbnail": "https://i2.ytimg.com/vi/EkXFrY-TYcY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=EkXFrY-TYcY",
+   "ratio": 2.6,
+   "median": 1201,
    "group": "general",
-   "days_old": 6
+   "days_old": 5
   },
   {
    "id": "DEYp5r9CgmQ",
    "title": "Why I fell in love with Japanese Art and Kintsugi",
    "channel": "Ask Japanese",
    "published": "2026-12-25T08:45:03+00:00",
-   "views": 21318,
+   "views": 21610,
    "thumbnail": "https://i1.ytimg.com/vi/DEYp5r9CgmQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DEYp5r9CgmQ",
-   "ratio": 2.4,
-   "median": 8763,
+   "ratio": 2.5,
+   "median": 8765,
    "group": "japan",
-   "days_old": 4
-  },
-  {
-   "id": "EkXFrY-TYcY",
-   "title": "What Do NBA Players Do For a Living?",
-   "channel": "Ted Zhar",
-   "published": "2026-12-25T18:22:08+00:00",
-   "views": 3093,
-   "thumbnail": "https://i2.ytimg.com/vi/EkXFrY-TYcY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=EkXFrY-TYcY",
-   "ratio": 2.4,
-   "median": 1273,
-   "group": "general",
-   "days_old": 4
+   "days_old": 5
   },
   {
    "id": "baKUFAxcwkA",
    "title": "He Became a BILLIONAIRE From Paw Patrol 🤯",
    "channel": "School of Hard Knocks",
    "published": "2026-12-27T18:42:42+00:00",
-   "views": 894827,
+   "views": 1038545,
    "thumbnail": "https://i3.ytimg.com/vi/baKUFAxcwkA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=baKUFAxcwkA",
-   "ratio": 1.6,
-   "median": 544434,
+   "ratio": 1.9,
+   "median": 548907,
    "group": "general",
-   "days_old": 2
+   "days_old": 3
   }
  ],
  "search_top_week": [
   {
-   "id": "MjLnJ__99CU",
-   "title": "BEST Reactions 2026: Japanese Polyglot SHOCKS the World in Their Native Languages!",
-   "channel": "Kazu Languages",
-   "views": 734069,
-   "age": "4d ago",
-   "url": "https://www.youtube.com/watch?v=MjLnJ__99CU",
-   "query": "how do you speak english street interview"
-  },
-  {
    "id": "AwuYTFtcbSw",
    "title": "The 79-Year-Old Bangkok Taxi Driver Who Speaks English Like John Wayne | Off Script Off Record EP.10",
    "channel": "terodigital and 2 more",
-   "views": 500008,
-   "age": "3d ago",
+   "views": 529407,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=AwuYTFtcbSw",
+   "query": "how do you speak english street interview"
+  },
+  {
+   "id": "3DVTsGwoueI",
+   "title": "\"You Need to Speak English\" - \"Don't You Ever Touch Me Like That!\" - He Was Only Asking a Question",
+   "channel": "Badge & Verdict",
+   "views": 119601,
+   "age": "6d ago",
+   "url": "https://www.youtube.com/watch?v=3DVTsGwoueI",
    "query": "how do you speak english street interview"
   },
   {
    "id": "qhMaCJ98hTQ",
    "title": "JAPAN HAS CHANGED | 9 New Things Tourists Must Know in 2027",
    "channel": "Toshi Guide from Japan",
-   "views": 77536,
-   "age": "3d ago",
+   "views": 95213,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=qhMaCJ98hTQ",
    "query": "asking tourists in tokyo"
   },
@@ -87,62 +74,71 @@
    "id": "3D5mj8yEsO0",
    "title": "English Accents Ranked From Easiest to Hardest",
    "channel": "LingoDude",
-   "views": 76374,
-   "age": "5d ago",
+   "views": 82412,
+   "age": "6d ago",
    "url": "https://www.youtube.com/watch?v=3D5mj8yEsO0",
    "query": "how do you speak english street interview"
-  },
-  {
-   "id": "VOU7PWz_25U",
-   "title": "I Moved to a JAPANESE College... The Girls Don't Know I Understand EVERYTHING",
-   "channel": "Remy",
-   "views": 51401,
-   "age": "7d ago",
-   "url": "https://www.youtube.com/watch?v=VOU7PWz_25U",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "-AOTqripJZw",
-   "title": "What $87K to $219K Buys in Japan's Hot Spring City",
-   "channel": "Shu Matsuo Post",
-   "views": 34015,
-   "age": "1d ago",
-   "url": "https://www.youtube.com/watch?v=-AOTqripJZw",
-   "query": "asking foreigners in japan"
-  },
-  {
-   "id": "qX5C43LR7lI",
-   "title": "✈️ What you need to know for Going to Japan in 2027 ✈️",
-   "channel": "Cakes with Faces",
-   "views": 28184,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=qX5C43LR7lI",
-   "query": "asking foreigners in japan"
   },
   {
    "id": "ON1r3MwEcRI",
    "title": "Why Singaporeans Speak English, But You Can't Understand Them",
    "channel": "Farthing Explains",
-   "views": 22225,
-   "age": "4d ago",
+   "views": 48557,
+   "age": "5d ago",
    "url": "https://www.youtube.com/watch?v=ON1r3MwEcRI",
    "query": "how do you speak english street interview"
+  },
+  {
+   "id": "-AOTqripJZw",
+   "title": "Japan's Hot Spring City: $87K Fixer vs $182K New Home",
+   "channel": "Shu Matsuo Post",
+   "views": 40179,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=-AOTqripJZw",
+   "query": "asking foreigners in japan"
   },
   {
    "id": "BFifsjtO1io",
    "title": "I Make Less Money in Japan Than in the U.S. But I'm Happier Than Ever",
    "channel": "for nomads. and Krown Me Yaya",
-   "views": 18257,
-   "age": "1d ago",
+   "views": 36339,
+   "age": "2d ago",
    "url": "https://www.youtube.com/watch?v=BFifsjtO1io",
    "query": "asking foreigners in japan"
+  },
+  {
+   "id": "XUW8HuyO28U",
+   "title": "After Work in Tokyo 🇯🇵 | Sleeping Alone in a Tiny $19 Capsule Hotel",
+   "channel": "Daichi🇯🇵",
+   "views": 20638,
+   "age": "3d ago",
+   "url": "https://www.youtube.com/watch?v=XUW8HuyO28U",
+   "query": "asking tourists in tokyo"
+  },
+  {
+   "id": "fwzu1DP8Dvs",
+   "title": "\"I was stunned by the streets of Japan...\" We asked three female college students visiting Japan ...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 19502,
+   "age": "13h ago",
+   "url": "https://www.youtube.com/watch?v=fwzu1DP8Dvs",
+   "query": "street interview japan"
+  },
+  {
+   "id": "_TrXn3R8oFQ",
+   "title": "\"I never want to eat anything else after this\": A British food blogger in Tokyo finds a hidden al...",
+   "channel": "ニッポンに夢中",
+   "views": 17413,
+   "age": "4d ago",
+   "url": "https://www.youtube.com/watch?v=_TrXn3R8oFQ",
+   "query": "asking tourists in tokyo"
   },
   {
    "id": "Ow0HNtBwq1E",
    "title": "My Japanese Wife Won't Work in Japan. How We Will Survive.",
    "channel": "Clem in Japan",
-   "views": 16005,
-   "age": "3d ago",
+   "views": 17216,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=Ow0HNtBwq1E",
    "query": "asking foreigners in japan"
   },
@@ -150,91 +146,82 @@
    "id": "5SIoE_Zy-2M",
    "title": "I Found This Filipina on the Streets! ",
    "channel": "Vlog in Vain",
-   "views": 12894,
-   "age": "1d ago",
+   "views": 16991,
+   "age": "2d ago",
    "url": "https://www.youtube.com/watch?v=5SIoE_Zy-2M",
    "query": "street interview japan"
   },
   {
-   "id": "GbbzC2K9txg",
-   "title": "Where Tokyo Bartenders Drink After Midnight in Golden Gai",
-   "channel": "ShoMeJapan",
-   "views": 12779,
+   "id": "xQa0tBDG-D0",
+   "title": "[Shocking] We asked 8 groups of foreigners, \"What was different from what you expected in Japan?\"...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 15485,
    "age": "1d ago",
-   "url": "https://www.youtube.com/watch?v=GbbzC2K9txg",
-   "query": "asking tourists in tokyo"
+   "url": "https://www.youtube.com/watch?v=xQa0tBDG-D0",
+   "query": "street interview japan"
   },
   {
-   "id": "CjW_A3lPLPI",
-   "title": "He Never Applied for This Job at a Japanese University",
-   "channel": "Otsukare Japan",
-   "views": 10879,
-   "age": "4d ago",
-   "url": "https://www.youtube.com/watch?v=CjW_A3lPLPI",
+   "id": "ZqtiCZ7YHO4",
+   "title": "\"A country like no other in the world...\" Asking an Irish couple in their 60s visiting Japan for ...",
+   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
+   "views": 14027,
+   "age": "2d ago",
+   "url": "https://www.youtube.com/watch?v=ZqtiCZ7YHO4",
    "query": "asking foreigners in japan"
   },
   {
    "id": "SKNpRjYROFE",
    "title": "Random English Conversation with a Myanmar Student 🇲🇲 | Street Interview",
    "channel": "Harry Phyo Travel  and Myanmar Shorts ",
-   "views": 10556,
-   "age": "5d ago",
+   "views": 11500,
+   "age": "6d ago",
    "url": "https://www.youtube.com/watch?v=SKNpRjYROFE",
    "query": "how do you speak english street interview"
   },
   {
-   "id": "xQa0tBDG-D0",
-   "title": "[Shocking] We asked 8 groups of foreigners, \"What was different from what you expected in Japan?\"...",
-   "channel": "世界がハマるニッポン【外国人に聞いてみた】",
-   "views": 9520,
-   "age": "12h ago",
-   "url": "https://www.youtube.com/watch?v=xQa0tBDG-D0",
-   "query": "street interview japan"
+   "id": "rYgkVvS4Bmo",
+   "title": "[Overseas Reaction] Foreigner infuriated by Japanese language requirement: \"I've been in Japan fo...",
+   "channel": "世界が味方したニッポン",
+   "views": 9808,
+   "age": "1d ago",
+   "url": "https://www.youtube.com/watch?v=rYgkVvS4Bmo",
+   "query": "asking foreigners in japan"
   },
   {
    "id": "n8Mt8w8ZOKg",
    "title": "I Finally Found My Voice After Meeting Just 100 Foreigners | English Speaking for Non-Native Spea...",
    "channel": "김원샷의 원싸이트",
-   "views": 8875,
-   "age": "3d ago",
+   "views": 9248,
+   "age": "4d ago",
    "url": "https://www.youtube.com/watch?v=n8Mt8w8ZOKg",
    "query": "how do you speak english street interview"
   },
   {
+   "id": "SLBRssXtYUQ",
+   "title": "Why 95% of Foreign Buyers Skip Cheap Japan Fixers",
+   "channel": "Shu Matsuo Post and AkiyaHub",
+   "views": 8570,
+   "age": "11h ago",
+   "url": "https://www.youtube.com/watch?v=SLBRssXtYUQ",
+   "query": "asking foreigners in japan"
+  },
+  {
    "id": "uhIsNTDLdRc",
-   "title": "71.1% of Foreigners Stopped by Japanese Police",
+   "title": "Japanese Police Stops: Racial Profiling or Law Enforcement?",
    "channel": "Gaijin50 Plus",
-   "views": 5300,
-   "age": "5d ago",
+   "views": 5335,
+   "age": "7d ago",
    "url": "https://www.youtube.com/watch?v=uhIsNTDLdRc",
    "query": "asking foreigners in japan"
   },
   {
-   "id": "mU9jcyvzN9Y",
-   "title": "Master you english speaking in 2027",
-   "channel": "Saumya",
-   "views": 1527,
-   "age": "1d ago",
-   "url": "https://www.youtube.com/watch?v=mU9jcyvzN9Y",
-   "query": "how do you speak english street interview"
-  },
-  {
-   "id": "xASi5AEHiw4",
-   "title": "Why a Japanese woman will always Lie about Her Age to Foreigner men",
-   "channel": "Tsumugi of Japan",
-   "views": 1217,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=xASi5AEHiw4",
+   "id": "EkEWABr83uc",
+   "title": "My Salary Is $1,000 a Month... Can I Actually Save Money? | I was Poor Japanese Salaryman",
+   "channel": "Life in Japan as Japanese ",
+   "views": 5065,
+   "age": "9h ago",
+   "url": "https://www.youtube.com/watch?v=EkEWABr83uc",
    "query": "asking foreigners in japan"
-  },
-  {
-   "id": "6xJU927WxcY",
-   "title": "Two Foreigners Speaking ONLY Japanese in Tokyo?! Why Do They Love Shimokitazawa? 👕[Street Interview]",
-   "channel": "Unfiltered Japan",
-   "views": 893,
-   "age": "5d ago",
-   "url": "https://www.youtube.com/watch?v=6xJU927WxcY",
-   "query": "street interview japan"
   }
  ],
  "errors": []
